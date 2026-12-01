@@ -9,6 +9,7 @@ public class ChargeJump : MonoBehaviour
     [SerializeField] private MovementScript movementScript;
     [SerializeField] private Slider slider;
     [SerializeField] private Rigidbody2D myRigidbody;
+    [SerializeField] private Animator anim;
     [SerializeField] private float chargeJumpForce = 50;
     float sliderIncrement;
 
@@ -45,18 +46,21 @@ public class ChargeJump : MonoBehaviour
             slider.value += Time.deltaTime / BeatLength;
             if (Keyboard.current.aKey.isPressed && !Keyboard.current.dKey.isPressed)
             {
+                anim.SetInteger("facing", -1);
                 facing = -1;
-                eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
+                //eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
             }
             else if (Keyboard.current.dKey.isPressed && !Keyboard.current.aKey.isPressed)
             {
+                anim.SetInteger("facing", 1);
                 facing = 1;
-                eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
+                //eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
             }
             else
             {
+                anim.SetInteger("facing", 0);
                 facing = 0;
-                eyes.transform.position = transform.position;
+                //eyes.transform.position = transform.position;
             }
         }
         if (!movementScript.onGround)

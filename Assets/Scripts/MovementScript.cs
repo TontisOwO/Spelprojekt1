@@ -148,15 +148,15 @@ public class MovementScript : MonoBehaviour
         // VILMER :D
         if (myRigidbody.linearVelocityX < 0)
         {
-            chargeJump.eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
+            //chargeJump.eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
         }
         else if (myRigidbody.linearVelocityX > 0)
         {
-            chargeJump.eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
+            //chargeJump.eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
         }
         else
         {
-            chargeJump.eyes.transform.position = transform.position;
+            //chargeJump.eyes.transform.position = transform.position;
         }
         if (onGround && moveAction.ReadValue<Vector2>().x == 0)
         {
