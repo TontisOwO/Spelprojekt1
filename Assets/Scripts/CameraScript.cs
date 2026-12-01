@@ -11,7 +11,7 @@ public class CameraScript : MonoBehaviour
     {
         position = Vector2.Lerp(player.transform.position, transform.position, Mathf.Pow(0.5f, speed * 1f/30));
         position.z = -10;
-        position.x = 0;
+        //position.x = 0;
         transform.position = position;
     }
 }

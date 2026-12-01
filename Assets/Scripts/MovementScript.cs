@@ -40,6 +40,10 @@ public class MovementScript : MonoBehaviour
     [Header("ChargeJump")]
     InputAction chargeJumpAction;
 
+    [Header("Animation")]
+    [SerializeField] Animator anim;
+    [SerializeField] SpriteRenderer visual;
+
     private void Awake()
     {
         for (int i = 0; i < 4; i++)
@@ -106,6 +110,46 @@ public class MovementScript : MonoBehaviour
         }
         //
         JumpHandlingP2();
+        SimpleAnimationHandling();
+    }
+
+    private void SimpleAnimationHandling()
+    {
+        if (!(chargeJumpAction.IsPressed() && onGround))
+        {
+            if (myRigidbody.linearVelocityX < 0)
+            {
+                visual.flipX = false;
+            }
+            else if (myRigidbody.linearVelocityX > 0)
+            {
+                visual.flipX = true;
+            }
+
+            if (!onLeftWall && !onRightWall)
+            {
+                if (myRigidbody.linearVelocityY < 0)
+                {
+                    anim.CrossFade("up", 0);
+                }
+                else if (myRigidbody.linearVelocityY > 0)
+                {
+                    anim.CrossFade("down", 0);
+                }
+                else if (myRigidbody.linearVelocityX != 0)
+                {
+                    anim.CrossFade("walk", 0);
+                }
+                else
+                {
+                    anim.CrossFade("idle", 0);
+                }
+            }
+            else if (onRightWall || onLeftWall)
+            {
+                anim.CrossFade("wall", 0);
+            }
+        }
     }
 
     private void MovementHandling()
