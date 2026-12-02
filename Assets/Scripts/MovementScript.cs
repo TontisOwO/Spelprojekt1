@@ -130,17 +130,20 @@ public class MovementScript : MonoBehaviour
             {
                 anim.CrossFade("wall", 0);
             }
-            else 
+            else if (!onGround)
             {
                 if (myRigidbody.linearVelocityY < -1)
                 {
                     anim.CrossFade("down", 0);
                 }
-                else if (myRigidbody.linearVelocityY > 1)
+                else if (myRigidbody.linearVelocityY > 1.5f)
                 {
                     anim.CrossFade("up", 0);
                 }
-                else if (myRigidbody.linearVelocityX != 0)
+            }
+            else
+            {
+                if (myRigidbody.linearVelocityX < -0.5f || myRigidbody.linearVelocityX > 0.5f)
                 {
                     anim.CrossFade("walk", 0);
                 }
