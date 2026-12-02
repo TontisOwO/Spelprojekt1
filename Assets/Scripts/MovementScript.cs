@@ -136,7 +136,7 @@ public class MovementScript : MonoBehaviour
                 {
                     anim.CrossFade("down", 0);
                 }
-                else if (myRigidbody.linearVelocityY > 1.5f)
+                else if (myRigidbody.linearVelocityY > 1)
                 {
                     anim.CrossFade("up", 0);
                 }
