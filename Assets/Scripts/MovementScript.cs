@@ -45,6 +45,11 @@ public class MovementScript : MonoBehaviour
     [SerializeField] Animator anim;
     [SerializeField] SpriteRenderer visual;
 
+    [Header("Audio")]
+    [SerializeField] AudioSource audioSource;
+    [SerializeField] AudioClip[] jumpSounds;
+    private int jumpSound = 0;
+
     private void Awake()
     {
         for (int i = 0; i < 4; i++)
@@ -235,6 +240,8 @@ public class MovementScript : MonoBehaviour
             myRigidbody.linearVelocityY = jumpForce;
             jumpTime = 0;
             jumping = true;
+            audioSource.PlayOneShot(jumpSounds[jumpSound]);
+            CycleJumpSound();
         }
     }
     private void JumpHandlingP2()
@@ -263,6 +270,8 @@ public class MovementScript : MonoBehaviour
                 myRigidbody.linearVelocityX = wallJumpForceX;
                 leaveLeftWall = true;
                 pressWalljump = true;
+                audioSource.PlayOneShot(jumpSounds[jumpSound]);
+                CycleJumpSound();
             }
             if (onRightWall)
             {
@@ -270,11 +279,21 @@ public class MovementScript : MonoBehaviour
                 myRigidbody.linearVelocityX = -wallJumpForceX;
                 leaveRightWall = true;
                 pressWalljump = true;
+                audioSource.PlayOneShot(jumpSounds[jumpSound]);
+                CycleJumpSound();
             }
         }
         if (Keyboard.current.spaceKey.wasReleasedThisFrame)
         {
             pressWalljump = false;
+        }
+    }
+    private void CycleJumpSound()
+    {
+        jumpSound++;
+        if (jumpSound == jumpSounds.Length)
+        {
+            jumpSound = 0;
         }
     }
 }

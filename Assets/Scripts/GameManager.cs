@@ -29,7 +29,7 @@ public class GameManager : MonoBehaviour
         if (Keyboard.current.digit1Key.wasPressedThisFrame)
         {
             track.volume = 1;
-            demoDm.volume = 0;
+            //demoDm.volume = 0;
         }
         if (Keyboard.current.digit2Key.wasPressedThisFrame)
         {
@@ -65,7 +65,7 @@ public class GameManager : MonoBehaviour
             }
             else if (track.time == 0)
             {
-                track.Play();
+                //track.Play();
                 track.time = trackStart;
             }
         }
