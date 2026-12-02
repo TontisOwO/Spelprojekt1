@@ -144,7 +144,7 @@ public class MovementScript : MonoBehaviour
             }
             else if (onGround)
             {
-                if (myRigidbody.linearVelocityX < -0.5f || myRigidbody.linearVelocityX > 0.5f)
+                if (myRigidbody.linearVelocityX < -0.8f || myRigidbody.linearVelocityX > 0.8f)
                 {
                     anim.CrossFade("walk", 0);
                 }
