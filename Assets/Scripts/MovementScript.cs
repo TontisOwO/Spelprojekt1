@@ -117,24 +117,28 @@ public class MovementScript : MonoBehaviour
     {
         if (!(chargeJumpAction.IsPressed() && onGround))
         {
-            if (myRigidbody.linearVelocityX < 0)
+            if (myRigidbody.linearVelocityX < -1)
             {
                 visual.flipX = false;
             }
-            else if (myRigidbody.linearVelocityX > 0)
+            else if (myRigidbody.linearVelocityX > 1)
             {
                 visual.flipX = true;
             }
 
-            if (!onLeftWall && !onRightWall)
+            if ((onRightWall || onLeftWall) && !onGround)
             {
-                if (myRigidbody.linearVelocityY < 0)
-                {
-                    anim.CrossFade("up", 0);
-                }
-                else if (myRigidbody.linearVelocityY > 0)
+                anim.CrossFade("wall", 0);
+            }
+            else 
+            {
+                if (myRigidbody.linearVelocityY < -1)
                 {
                     anim.CrossFade("down", 0);
+                }
+                else if (myRigidbody.linearVelocityY > 1)
+                {
+                    anim.CrossFade("up", 0);
                 }
                 else if (myRigidbody.linearVelocityX != 0)
                 {
@@ -144,10 +148,6 @@ public class MovementScript : MonoBehaviour
                 {
                     anim.CrossFade("idle", 0);
                 }
-            }
-            else if (onRightWall || onLeftWall)
-            {
-                anim.CrossFade("wall", 0);
             }
         }
     }
