@@ -891,10 +891,7 @@ MonoBehaviour:
 
     space to jump
 
-    shift to charge
-
-    1 and 2 to change
-    music'
+    1 and 2 to change music'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1517,7 +1514,7 @@ Transform:
   m_GameObject: {fileID: 472523749}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 18, y: 96.1, z: 0}
+  m_LocalPosition: {x: 18.9, y: 96.3, z: 0}
   m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1827,7 +1824,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5859681797789812809, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5859681797789812809, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3518,7 +3515,7 @@ Transform:
   m_GameObject: {fileID: 987748447}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 18, y: 114, z: 0}
+  m_LocalPosition: {x: 17.9, y: 114, z: 0}
   m_LocalScale: {x: 3, y: 40, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5264,7 +5261,7 @@ Transform:
   m_GameObject: {fileID: 1893351954}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.63, y: 100.27, z: 0}
+  m_LocalPosition: {x: -7.63, y: 81.95, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

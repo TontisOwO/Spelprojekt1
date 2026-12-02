@@ -1,3 +1,4 @@
+using System.Xml;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -126,22 +127,17 @@ public class MovementScript : MonoBehaviour
                 visual.flipX = true;
             }
 
-            if ((onRightWall || onLeftWall) && !onGround)
+            if (onLeftWall && !onGround)
             {
+                visual.flipX = false;
                 anim.CrossFade("wall", 0);
             }
-            else if (!onGround)
+            else if (onRightWall && !onGround)
             {
-                if (myRigidbody.linearVelocityY < -1)
-                {
-                    anim.CrossFade("down", 0);
-                }
-                else if (myRigidbody.linearVelocityY > 1)
-                {
-                    anim.CrossFade("up", 0);
-                }
+                visual.flipX = true;
+                anim.CrossFade("wall", 0);
             }
-            else
+            else if (onGround)
             {
                 if (myRigidbody.linearVelocityX < -0.5f || myRigidbody.linearVelocityX > 0.5f)
                 {
@@ -150,6 +146,17 @@ public class MovementScript : MonoBehaviour
                 else
                 {
                     anim.CrossFade("idle", 0);
+                }
+            }
+            else
+            {
+                if (myRigidbody.linearVelocityY < -1)
+                {
+                    anim.CrossFade("down", 0);
+                }
+                else if (myRigidbody.linearVelocityY > 1)
+                {
+                    anim.CrossFade("up", 0);
                 }
             }
         }
