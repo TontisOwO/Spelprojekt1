@@ -1,6 +1,7 @@
 using System.Xml;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Tilemaps;
 
 public class MovementScript : MonoBehaviour
 {
@@ -15,7 +16,8 @@ public class MovementScript : MonoBehaviour
 
     public bool onGround, onLeftWall, onRightWall;
 
-    private float coyoteFrames;
+    private float coyoteFramesGround, coyoteFramesLeftWall, coyoteFramesRightWall;
+    [SerializeField] private float coyoteFrames = 0.1f;
 
     [Header("Movement")]
 
@@ -162,6 +164,11 @@ public class MovementScript : MonoBehaviour
         if (myRigidbody.IsTouching(contactFilters[1]))
         {
             onGround = true;
+            coyoteFramesGround = 0;
+        }
+        else if (coyoteFramesGround < coyoteFrames)
+        {
+            coyoteFramesGround += Time.deltaTime;
         }
         else
         {
@@ -171,6 +178,10 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = true;
         }
+        else if (coyoteFramesLeftWall < coyoteFrames)
+        {
+            coyoteFramesLeftWall += Time.deltaTime;
+        }
         else
         {
             onLeftWall = false;
@@ -178,6 +189,10 @@ public class MovementScript : MonoBehaviour
         if (myRigidbody.IsTouching(contactFilters[2]))
         {
             onRightWall = true;
+        }
+        else if (coyoteFramesRightWall < coyoteFrames)
+        {
+            coyoteFramesRightWall += Time.deltaTime;
         }
         else
         {
