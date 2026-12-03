@@ -202,6 +202,7 @@ public class MovementScript : MonoBehaviour
         }
         if (myRigidbody.IsTouching(contactFilters[3]))
         {
+            jumping = false;
         }
         if (onLeftWall)
         {
