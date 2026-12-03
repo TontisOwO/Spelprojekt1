@@ -15,6 +15,8 @@ public class MovementScript : MonoBehaviour
 
     public bool onGround, onLeftWall, onRightWall;
 
+    private float coyoteFrames;
+
     [Header("Movement")]
 
     InputAction moveAction;
@@ -78,20 +80,8 @@ public class MovementScript : MonoBehaviour
             leaveLeftWall = false;
             leaveRightWall = false;
         }
-        onGround = myRigidbody.IsTouching(contactFilters[1]);
-        onLeftWall = myRigidbody.IsTouching(contactFilters[0]);
-        onRightWall = myRigidbody.IsTouching(contactFilters[2]);
-        if (myRigidbody.IsTouching(contactFilters[3]))
-        {
-        }
-        if (onLeftWall)
-        {
-            leaveRightWall = false;
-        }
-        if (onRightWall)
-        {
-            leaveLeftWall = false;
-        }
+
+        CollisionHandling();
 
         if (canMove)
         {
@@ -164,6 +154,45 @@ public class MovementScript : MonoBehaviour
                     anim.CrossFade("up", 0);
                 }
             }
+        }
+    }
+
+    private void CollisionHandling()
+    {
+        if (myRigidbody.IsTouching(contactFilters[1]))
+        {
+            onGround = true;
+        }
+        else
+        {
+            onGround = false;
+        }
+        if (myRigidbody.IsTouching(contactFilters[0]))
+        {
+            onLeftWall = true;
+        }
+        else
+        {
+            onLeftWall = false;
+        }
+        if (myRigidbody.IsTouching(contactFilters[2]))
+        {
+            onRightWall = true;
+        }
+        else
+        {
+            onRightWall = false;
+        }
+        if (myRigidbody.IsTouching(contactFilters[3]))
+        {
+        }
+        if (onLeftWall)
+        {
+            leaveRightWall = false;
+        }
+        if (onRightWall)
+        {
+            leaveLeftWall = false;
         }
     }
 
