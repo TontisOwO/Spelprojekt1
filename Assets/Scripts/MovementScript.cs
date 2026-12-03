@@ -286,6 +286,7 @@ public class MovementScript : MonoBehaviour
             myRigidbody.linearVelocityY = jumpForce;
             jumpTime = 0;
             jumping = true;
+            onGround = false;
             audioSource.PlayOneShot(jumpSounds[jumpSound]);
             CycleJumpSound();
         }
@@ -316,6 +317,7 @@ public class MovementScript : MonoBehaviour
                 myRigidbody.linearVelocityX = wallJumpForceX;
                 leaveLeftWall = true;
                 pressWalljump = true;
+                onLeftWall = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
             }
@@ -325,6 +327,7 @@ public class MovementScript : MonoBehaviour
                 myRigidbody.linearVelocityX = -wallJumpForceX;
                 leaveRightWall = true;
                 pressWalljump = true;
+                onRightWall = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
             }
