@@ -177,6 +177,7 @@ public class MovementScript : MonoBehaviour
         if (myRigidbody.IsTouching(contactFilters[0]))
         {
             onLeftWall = true;
+            coyoteFramesLeftWall = 0;
         }
         else if (coyoteFramesLeftWall < coyoteFrames)
         {
@@ -189,6 +190,7 @@ public class MovementScript : MonoBehaviour
         if (myRigidbody.IsTouching(contactFilters[2]))
         {
             onRightWall = true;
+            coyoteFramesRightWall = 0;
         }
         else if (coyoteFramesRightWall < coyoteFrames)
         {
