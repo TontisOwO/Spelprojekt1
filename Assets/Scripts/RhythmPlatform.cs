@@ -11,7 +11,7 @@ public class RhythmPlatform : MonoBehaviour
     [SerializeField] private float timer, startOffset, BPM;
     private float realFrequency;
     [SerializeField] private int Beat = 1, beatsOn = 1, beatsOff = 1;
-    private int beatCounter;
+    [SerializeField] private int beatCounter;
     [SerializeField] private bool startOff;
     private bool canSwitch;
 
@@ -22,7 +22,7 @@ public class RhythmPlatform : MonoBehaviour
 
     private void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         halfTransparent = new Color(1, 1, 1, 0.1f);
     }
 
