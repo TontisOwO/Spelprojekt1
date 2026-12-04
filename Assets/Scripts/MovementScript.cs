@@ -161,7 +161,7 @@ public class MovementScript : MonoBehaviour
 
     private void CollisionHandling()
     {
-        if (myRigidbody.IsTouching(contactFilters[1]))
+        if (myRigidbody.IsTouching(contactFilters[1]) && !jumping)
         {
             onGround = true;
             coyoteFramesGround = 0;
@@ -174,7 +174,7 @@ public class MovementScript : MonoBehaviour
         {
             onGround = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[0]))
+        if (myRigidbody.IsTouching(contactFilters[0]) && !pressWalljump)
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
@@ -187,7 +187,7 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[2]))
+        if (myRigidbody.IsTouching(contactFilters[2]) && !pressWalljump)
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
