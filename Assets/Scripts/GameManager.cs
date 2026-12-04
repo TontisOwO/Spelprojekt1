@@ -47,6 +47,7 @@ public class GameManager : MonoBehaviour
             //singleBeat.Play();
             trackBeats++;
             demoDmBeats++;
+            Debug.Log(demoDmBeats);
             if (trackBeats == beatsUntilLoop)
             {
                 trackBeats = 0;
@@ -79,6 +80,7 @@ public class GameManager : MonoBehaviour
             else if (demoDm.time == 0)
             {
                 demoDm.Play();
+                timer -= Time.fixedDeltaTime;
             }
         }
     }
