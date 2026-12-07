@@ -3877,8 +3877,8 @@ Transform:
   m_GameObject: {fileID: 472523749}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 18.9, y: 96.3, z: 0}
-  m_LocalScale: {x: 5, y: 5, z: 1}
+  m_LocalPosition: {x: 19.9277, y: 81.5445, z: 0}
+  m_LocalScale: {x: 7.0555, y: 34.511, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -8314,8 +8314,8 @@ Transform:
   m_GameObject: {fileID: 987748447}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 17.9, y: 114, z: 0}
-  m_LocalScale: {x: 3, y: 40, z: 1}
+  m_LocalPosition: {x: 19.9555, y: 95.574, z: 0}
+  m_LocalScale: {x: 7.1109, y: 76.852005, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -14105,6 +14105,8 @@ MonoBehaviour:
   jumpForce: 8
   jumpReduceMulti: 1
   jumpReduceBase: 1
+  pressingJump: 0
+  inputBufferTime: 0
   wallJumpForceX: 6
   wallJumpForceY: 6
   leaveLeftWall: 0
