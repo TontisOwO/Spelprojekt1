@@ -14212,12 +14212,17 @@ MonoBehaviour:
   jumpForce: 8
   jumpReduceMulti: 1
   jumpReduceBase: 1
+  jumping: 0
   pressingJump: 0
-  inputBufferTime: 0
+  stopJump: 0
+  inputBufferTime: 0.1
+  jumpTimeMin: 0.4
   wallJumpForceX: 6
   wallJumpForceY: 6
   leaveLeftWall: 0
   leaveRightWall: 0
+  pressWallJump: 0
+  canWallJump: 0
   anim: {fileID: 654443464}
   visual: {fileID: 654443465}
   audioSource: {fileID: 1893351961}
