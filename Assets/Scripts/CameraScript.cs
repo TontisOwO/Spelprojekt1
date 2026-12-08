@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CameraScript : MonoBehaviour
 {
-    [SerializeField] GameObject player;
+    [SerializeField] MovementScript player;
     [SerializeField] float maxHeight = 1000;
     [SerializeField] float minHeight = -1000;
 
@@ -11,7 +11,7 @@ public class CameraScript : MonoBehaviour
 
     void FixedUpdate()
     {
-        position = Vector2.Lerp(player.transform.position, transform.position, Mathf.Pow(0.5f, speed * 1f/30));
+        position = Vector2.Lerp(player.CameraPoint, transform.position, Mathf.Pow(0.5f, speed * 1f/30));
         position.z = -10;
         position.x = 0;
         if (position.y > maxHeight)

@@ -51,7 +51,15 @@ public class MovementScript : MonoBehaviour
     [SerializeField] bool pressWallJump, canWallJump;
 
     [Header("ChargeJump")]
+
     InputAction chargeJumpAction;
+
+    [Header("Look")]
+
+    [SerializeField] float lookSwitch;
+    float lookUpTimer, lookDownTimer;
+    public Vector2 CameraPoint;
+    [SerializeField] float lookAlteration;
 
     [Header("Animation")]
 
@@ -121,6 +129,8 @@ public class MovementScript : MonoBehaviour
         //
         JumpHandlingP2();
         SimpleAnimationHandling();
+
+        Look();
     }
 
     private void SimpleAnimationHandling()
@@ -249,6 +259,30 @@ public class MovementScript : MonoBehaviour
         else
         {
             pressingJump = false;
+        }
+        if (!chargeJumpAction.IsPressed() && grounded /*&& moveAction.ReadValue<Vector2>().x == 0*/)
+        {
+            if (moveAction.ReadValue<Vector2>().y < 0)
+            {
+                lookDownTimer += Time.deltaTime;
+            }
+            else
+            {
+                lookDownTimer = 0;
+            }
+            if (moveAction.ReadValue<Vector2>().y > 0)
+            {
+                lookUpTimer += Time.deltaTime;
+            }
+            else
+            {
+                lookUpTimer = 0;
+            }
+        }
+        else
+        {
+            lookDownTimer = 0;
+            lookUpTimer = 0;
         }
     }
 
@@ -387,6 +421,20 @@ public class MovementScript : MonoBehaviour
             pressWallJump = false;
         }
     }
+
+    void Look()
+    {
+        CameraPoint = transform.position;
+        if (lookUpTimer >= lookSwitch)
+        {
+            CameraPoint.y += lookAlteration;
+        }
+        if (lookDownTimer >= lookSwitch)
+        {
+            CameraPoint.y -= lookAlteration;
+        }
+    }
+
     private void CycleJumpSound()
     {
         jumpSound++;
