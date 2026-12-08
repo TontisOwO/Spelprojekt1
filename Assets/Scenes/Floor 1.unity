@@ -4242,7 +4242,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 103.4174
+      value: 103.5
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5258,14 +5258,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   BPM: 95
-  trackBeatsUntilLoop: 32
-  demoDmBeatsUntilLoop: 96
-  beatsUntilLoop: 32
-  trackStart: 171.8
-  demoDmStart: 0
+  introTrackBeatsUntilLoop: 0
+  mainTrackBeatsUntilLoop: 96
+  playing: 0
   singleBeat: {fileID: 638090456}
-  track: {fileID: 638090455}
-  demoDm: {fileID: 638090454}
+  introTrack: {fileID: 0}
+  mainTrack: {fileID: 638090454}
+  mainTrackTrigger: {fileID: 0}
 --- !u!4 &638090458
 Transform:
   m_ObjectHideFlags: 0
@@ -6103,7 +6102,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 181671715601916322, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: Beat
-      value: 4
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2458729717294101015, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: m_LocalScale.x
@@ -6119,7 +6118,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2458729717294101015, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 31.5
+      value: 33.5
       objectReference: {fileID: 0}
     - target: {fileID: 2458729717294101015, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9497,7 +9496,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3579432152793207914, guid: d21327cd6292cf948bba8234cf0f756b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12531,7 +12530,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 103.4066
+      value: 103.5
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.z
@@ -13141,7 +13140,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 181671715601916322, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: Beat
-      value: 4
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 181671715601916322, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
+      propertyPath: startOff
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2458729717294101015, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: m_LocalScale.x
@@ -14364,7 +14367,7 @@ Transform:
   m_GameObject: {fileID: 1893351954}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.09, y: 115.7, z: 0}
+  m_LocalPosition: {x: -0.09, y: 17.7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
