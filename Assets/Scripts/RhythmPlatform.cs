@@ -14,7 +14,6 @@ public class RhythmPlatform : MonoBehaviour
     [SerializeField] private int beatCounter;
     [SerializeField] private bool startOff;
     private bool canSwitch;
-    private bool switching = false;
 
     Color halfTransparent;
 

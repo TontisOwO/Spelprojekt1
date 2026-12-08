@@ -9813,6 +9813,7 @@ MonoBehaviour:
   canWallJump: 0
   lookSwitch: 0
   CameraPoint: {x: 0, y: 0}
+  lookAlteration: 0
   anim: {fileID: 654443464}
   visual: {fileID: 654443465}
   audioSource: {fileID: 1893351961}
@@ -11523,11 +11524,20 @@ PrefabInstance:
       propertyPath: m_Name
       value: gameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 7748589396673310150, guid: 79cb9047fa5a790428796765ac7406b8, type: 3}
+      propertyPath: introTrack
+      value: 
+      objectReference: {fileID: 6380849602774923620}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 79cb9047fa5a790428796765ac7406b8, type: 3}
+--- !u!82 &6380849602774923620 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 8779213192146638053, guid: 79cb9047fa5a790428796765ac7406b8, type: 3}
+  m_PrefabInstance: {fileID: 6380849602774923619}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

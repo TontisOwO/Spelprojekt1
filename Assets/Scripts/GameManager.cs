@@ -9,7 +9,7 @@ public class GameManager : MonoBehaviour
     private int currentTrackBeatsUntilLoop;
     private float beatLength;
     private float timer;
-    private int beats = -1;
+    public int beats = -2;
     private float introTrackStart;
     private float mainTrackStart;
     public bool playing = false;
@@ -49,8 +49,11 @@ public class GameManager : MonoBehaviour
             else if (!playingMainTrack && (introTrack.time > 3 || introTrack.time == 0))
             {
                 introTrack.Play();
-                playing = true;
             }
+        }
+        if (beats == -1)
+        {
+            playing = true;
         }
         timer += Time.deltaTime;
     }
