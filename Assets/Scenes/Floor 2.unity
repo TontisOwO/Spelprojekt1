@@ -9395,7 +9395,7 @@ PrefabInstance:
     - target: {fileID: 7036581745053075068, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1893351954}
+      objectReference: {fileID: 1893351956}
     - target: {fileID: 8058083831804893746, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9800,10 +9800,19 @@ MonoBehaviour:
   jumpForce: 8
   jumpReduceMulti: 1
   jumpReduceBase: 1
+  jumping: 0
+  pressingJump: 0
+  stopJump: 0
+  inputBufferTime: 0
+  jumpTimeMin: 0
   wallJumpForceX: 6
   wallJumpForceY: 6
   leaveLeftWall: 0
   leaveRightWall: 0
+  pressWallJump: 0
+  canWallJump: 0
+  lookSwitch: 0
+  CameraPoint: {x: 0, y: 0}
   anim: {fileID: 654443464}
   visual: {fileID: 654443465}
   audioSource: {fileID: 1893351961}

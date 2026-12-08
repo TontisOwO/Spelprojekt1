@@ -3785,7 +3785,7 @@ BoxCollider2D:
   m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.6814115, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3795,7 +3795,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.3628228, y: 1}
   m_EdgeRadius: 0
 --- !u!249 &472523751
 AreaEffector2D:
@@ -8373,7 +8373,7 @@ BoxCollider2D:
   m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.5222889, y: 0.14469975}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -8383,7 +8383,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.0445778, y: 1.0450555}
   m_EdgeRadius: 0
 --- !u!249 &987748449
 AreaEffector2D:
@@ -14375,6 +14375,9 @@ MonoBehaviour:
   leaveRightWall: 0
   pressWallJump: 0
   canWallJump: 0
+  lookSwitch: 0.2
+  CameraPoint: {x: 0, y: 0}
+  lookAlteration: 7
   anim: {fileID: 654443464}
   visual: {fileID: 654443465}
   audioSource: {fileID: 1893351961}
@@ -16973,7 +16976,7 @@ PrefabInstance:
     - target: {fileID: 7036581745053075068, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1893351954}
+      objectReference: {fileID: 1893351956}
     - target: {fileID: 8058083831804893746, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
