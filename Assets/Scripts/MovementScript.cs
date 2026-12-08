@@ -36,25 +36,28 @@ public class MovementScript : MonoBehaviour
     InputAction jumpAction;
 
     float jumpTime;
-    bool jumping;
+    [SerializeField] bool jumping;
 
-    [SerializeField] bool pressingJump;
+    [SerializeField] bool pressingJump, stopJump;
     float releasedJump;
     [SerializeField] float inputBufferTime;
+    [SerializeField] float jumpTimeMin;
 
     [Header("WallJumping")]
 
     [SerializeField] float wallJumpForceX = 6;
     [SerializeField] float wallJumpForceY = 6;
     [SerializeField] bool leaveLeftWall, leaveRightWall;
-    bool pressWallJump;
+    [SerializeField] bool pressWallJump, canWallJump;
 
     [Header("ChargeJump")]
     InputAction chargeJumpAction;
 
     [Header("Animation")]
+
     [SerializeField] Animator anim;
     [SerializeField] SpriteRenderer visual;
+    bool grounded;
 
     [Header("Audio")]
     [SerializeField] AudioSource audioSource;
@@ -82,7 +85,7 @@ public class MovementScript : MonoBehaviour
     {
         if (!onGround && myRigidbody.IsTouching(contactFilters[1]))
         {
-            if (!((Keyboard.current.aKey.isPressed && !Keyboard.current.dKey.isPressed && myRigidbody.linearVelocityX < 0) || (Keyboard.current.dKey.isPressed && !Keyboard.current.aKey.isPressed && myRigidbody.linearVelocityX > 0)))
+            if (!((moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX < 0) || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX > 0)))
             {
                 myRigidbody.linearVelocityX = 0;
             }
@@ -90,9 +93,9 @@ public class MovementScript : MonoBehaviour
             leaveRightWall = false;
         }
 
-        CollisionHandling();
-
         InputHandling();
+
+        CollisionHandling();
 
         if (canMove)
         {
@@ -143,7 +146,7 @@ public class MovementScript : MonoBehaviour
                 visual.flipX = true;
                 anim.CrossFade("wall", 0);
             }
-            else if (onGround)
+            else if (grounded)
             {
                 if (myRigidbody.linearVelocityX < -0.8f || myRigidbody.linearVelocityX > 0.8f)
                 {
@@ -183,7 +186,10 @@ public class MovementScript : MonoBehaviour
         {
             onGround = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[0]) && !pressWallJump)
+
+        grounded = myRigidbody.IsTouching(contactFilters[1]);
+
+        if (myRigidbody.IsTouching(contactFilters[0]) && canWallJump)
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
@@ -196,7 +202,7 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[2]) && !pressWallJump)
+        if (myRigidbody.IsTouching(contactFilters[2]) && canWallJump)
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
@@ -211,8 +217,9 @@ public class MovementScript : MonoBehaviour
         }
         if (myRigidbody.IsTouching(contactFilters[3]))
         {
-            jumping = false;
+            stopJump = true;
         }
+
         if (onLeftWall)
         {
             leaveRightWall = false;
@@ -225,13 +232,17 @@ public class MovementScript : MonoBehaviour
 
     private void InputHandling()
     {
-        pressingJump = jumpAction.IsPressed();
+        if (jumpAction.WasPressedThisFrame())
+        {
+            jumping = false;
+            canWallJump = true;
+        }
         if (jumpAction.IsPressed())
         {
             pressingJump = true;
             releasedJump = 0;
         }
-        else if (releasedJump < inputBufferTime)
+        else if (releasedJump < inputBufferTime && !onGround)
         {
             releasedJump += Time.deltaTime;
         }
@@ -315,6 +326,7 @@ public class MovementScript : MonoBehaviour
             jumpTime = 0;
             jumping = true;
             onGround = false;
+            stopJump = false;
             audioSource.PlayOneShot(jumpSounds[jumpSound]);
             CycleJumpSound();
         }
@@ -325,19 +337,27 @@ public class MovementScript : MonoBehaviour
         {
             jumpTime += Time.deltaTime;
         }
-        if (!jumpAction.IsPressed() && jumping)
+        if (!jumpAction.IsPressed() && !stopJump)
         {
-            jumping = false;
+            stopJump = true;
+            if (jumpTime < jumpTimeMin)
+            {
+                jumpTime = jumpTimeMin;
+            }
             if (jumpForce - jumpTime * myRigidbody.gravityScale * (9.81f / jumpReduceMulti) >= 0)
             {
                 myRigidbody.linearVelocityY -= jumpForce - jumpTime * myRigidbody.gravityScale * (9.81f / jumpReduceMulti);
             }
         }
+        if (!pressingJump)
+        {
+            jumping = false;
+        }
     }
 
     private void WallJump()
     {
-        if (pressingJump && !onGround && !pressWallJump && !jumping)
+        if ((pressingJump && !onGround && !pressWallJump && !jumping) || (pressWallJump && canWallJump))
         {
             if (onLeftWall)
             {
@@ -346,6 +366,7 @@ public class MovementScript : MonoBehaviour
                 leaveLeftWall = true;
                 pressWallJump = true;
                 onLeftWall = false;
+                canWallJump = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
             }
@@ -356,11 +377,12 @@ public class MovementScript : MonoBehaviour
                 leaveRightWall = true;
                 pressWallJump = true;
                 onRightWall = false;
+                canWallJump = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
             }
         }
-        if(jumpAction.WasReleasedThisFrame())
+        if(!pressingJump)
         {
             pressWallJump = false;
         }
