@@ -21,26 +21,33 @@ public class MovementScript : MonoBehaviour
 
     [Header("Movement")]
 
-    InputAction moveAction;
-
     public bool canMove;
+
+    InputAction moveAction;
 
     [SerializeField] private float movementSpeed = 20, movementSpeedMax = 5, movementDeceleration = 40;
 
     [Header("Jumping")]
 
+
+    [SerializeField] float jumpForce;
+    [SerializeField] float jumpReduceMulti, jumpReduceBase;
+
     InputAction jumpAction;
 
-    [SerializeField] float jumpForce, jumpReduceMulti, jumpReduceBase;
     float jumpTime;
     bool jumping;
+
+    [SerializeField] bool pressingJump;
+    float releasedJump;
+    [SerializeField] float inputBufferTime;
 
     [Header("WallJumping")]
 
     [SerializeField] float wallJumpForceX = 6;
     [SerializeField] float wallJumpForceY = 6;
     [SerializeField] bool leaveLeftWall, leaveRightWall;
-    bool pressWalljump;
+    bool pressWallJump;
 
     [Header("ChargeJump")]
     InputAction chargeJumpAction;
@@ -84,6 +91,8 @@ public class MovementScript : MonoBehaviour
         }
 
         CollisionHandling();
+
+        InputHandling();
 
         if (canMove)
         {
@@ -174,7 +183,7 @@ public class MovementScript : MonoBehaviour
         {
             onGround = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[0]) && !pressWalljump)
+        if (myRigidbody.IsTouching(contactFilters[0]) && !pressWallJump)
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
@@ -187,7 +196,7 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[2]) && !pressWalljump)
+        if (myRigidbody.IsTouching(contactFilters[2]) && !pressWallJump)
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
@@ -211,6 +220,24 @@ public class MovementScript : MonoBehaviour
         if (onRightWall)
         {
             leaveLeftWall = false;
+        }
+    }
+
+    private void InputHandling()
+    {
+        pressingJump = jumpAction.IsPressed();
+        if (jumpAction.IsPressed())
+        {
+            pressingJump = true;
+            releasedJump = 0;
+        }
+        else if (releasedJump < inputBufferTime)
+        {
+            releasedJump += Time.deltaTime;
+        }
+        else
+        {
+            pressingJump = false;
         }
     }
 
@@ -282,7 +309,7 @@ public class MovementScript : MonoBehaviour
     }
     private void JumpHandling() 
     {
-        if (jumpAction.IsPressed() && onGround && !jumping && !chargeJumpAction.IsPressed())
+        if (pressingJump && onGround && !jumping && !chargeJumpAction.IsPressed())
         {
             myRigidbody.linearVelocityY = jumpForce;
             jumpTime = 0;
@@ -310,14 +337,14 @@ public class MovementScript : MonoBehaviour
 
     private void WallJump()
     {
-        if (Keyboard.current.spaceKey.isPressed && !onGround && !pressWalljump && !jumping)
+        if (pressingJump && !onGround && !pressWallJump && !jumping)
         {
             if (onLeftWall)
             {
                 myRigidbody.linearVelocityY = wallJumpForceY;
                 myRigidbody.linearVelocityX = wallJumpForceX;
                 leaveLeftWall = true;
-                pressWalljump = true;
+                pressWallJump = true;
                 onLeftWall = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
@@ -327,15 +354,15 @@ public class MovementScript : MonoBehaviour
                 myRigidbody.linearVelocityY = wallJumpForceY;
                 myRigidbody.linearVelocityX = -wallJumpForceX;
                 leaveRightWall = true;
-                pressWalljump = true;
+                pressWallJump = true;
                 onRightWall = false;
                 audioSource.PlayOneShot(jumpSounds[jumpSound]);
                 CycleJumpSound();
             }
         }
-        if (Keyboard.current.spaceKey.wasReleasedThisFrame)
+        if(jumpAction.WasReleasedThisFrame())
         {
-            pressWalljump = false;
+            pressWallJump = false;
         }
     }
     private void CycleJumpSound()
