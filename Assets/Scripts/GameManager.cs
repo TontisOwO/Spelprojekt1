@@ -6,7 +6,7 @@ public class GameManager : MonoBehaviour
     public float BPM;
     [SerializeField] private int introTrackBeatsUntilLoop;
     [SerializeField] private int mainTrackBeatsUntilLoop;
-    private int currentBeatsUntilLoop;
+    private int currentTrackBeatsUntilLoop;
     private float beatLength;
     private float timer;
     private int beats = -1;
@@ -16,42 +16,42 @@ public class GameManager : MonoBehaviour
     [SerializeField] private AudioSource singleBeat;
     [SerializeField] private AudioSource introTrack;
     [SerializeField] private AudioSource mainTrack;
-    [SerializeField] private GameObject mainTrackTrigger;
+    public bool playingMainTrack = false;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        currentTrackBeatsUntilLoop = introTrackBeatsUntilLoop;
         beatLength = 60 / BPM;
     }
 
     // Update is called once per frame
     void Update()
     {
-        timer += Time.deltaTime;
         if (timer >= beatLength)
         {
             timer -= beatLength;
             //singleBeat.Play();
             beats++;
             Debug.Log(beats);
-            if (beats == mainTrackBeatsUntilLoop)
+            if (beats == currentTrackBeatsUntilLoop)
             {
                 beats = 0;
             }
         }
         if (beats == 0)
         {
-            if (mainTrack.time >= mainTrackStart + 3)
+            if (playingMainTrack && (introTrack.time >= 3 || introTrack.time == 0) && (mainTrack.time > 3 || mainTrack.time == 0))
             {
-                Debug.Log("demo");
-                mainTrack.time = mainTrackStart;
-            }
-            else if (mainTrack.time == 0)
-            {
+                currentTrackBeatsUntilLoop = mainTrackBeatsUntilLoop;
                 mainTrack.Play();
+            }
+            else if (!playingMainTrack && (introTrack.time > 3 || introTrack.time == 0))
+            {
+                introTrack.Play();
                 playing = true;
-                timer -= Time.deltaTime;
             }
         }
+        timer += Time.deltaTime;
     }
 }
