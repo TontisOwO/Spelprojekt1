@@ -4,18 +4,19 @@ using UnityEngine.InputSystem;
 public class GameManager : MonoBehaviour
 {
     public float BPM;
-    [SerializeField] private int trackBeatsUntilLoop;
-    [SerializeField] private int demoDmBeatsUntilLoop;
-    [SerializeField] private int beatsUntilLoop;
+    [SerializeField] private int introTrackBeatsUntilLoop;
+    [SerializeField] private int mainTrackBeatsUntilLoop;
+    private int currentBeatsUntilLoop;
     private float beatLength;
     private float timer;
-    private int trackBeats = -1;
-    private int demoDmBeats = -1;
-    public float trackStart;
-    public float demoDmStart;
+    private int beats = -1;
+    private float introTrackStart;
+    private float mainTrackStart;
+    public bool playing = false;
     [SerializeField] private AudioSource singleBeat;
-    [SerializeField] private AudioSource track;
-    [SerializeField] private AudioSource demoDm;
+    [SerializeField] private AudioSource introTrack;
+    [SerializeField] private AudioSource mainTrack;
+    [SerializeField] private GameObject mainTrackTrigger;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -24,63 +25,32 @@ public class GameManager : MonoBehaviour
     }
 
     // Update is called once per frame
-    private void Update()
+    void Update()
     {
-        if (Keyboard.current.digit1Key.wasPressedThisFrame)
-        {
-            track.volume = 1;
-            //demoDm.volume = 0;
-        }
-        if (Keyboard.current.digit2Key.wasPressedThisFrame)
-        {
-            demoDm.volume = 1;
-            track.volume = 0;
-        }
-    }
-
-    void FixedUpdate()
-    {
-        timer += Time.fixedDeltaTime;
+        timer += Time.deltaTime;
         if (timer >= beatLength)
         {
             timer -= beatLength;
             //singleBeat.Play();
-            trackBeats++;
-            demoDmBeats++;
-            Debug.Log(demoDmBeats);
-            if (trackBeats == beatsUntilLoop)
+            beats++;
+            Debug.Log(beats);
+            if (beats == mainTrackBeatsUntilLoop)
             {
-                trackBeats = 0;
-            }
-            if (demoDmBeats == demoDmBeatsUntilLoop)
-            {
-                demoDmBeats = 0;
+                beats = 0;
             }
         }
-        if (trackBeats == 0)
+        if (beats == 0)
         {
-            if (track.time >= trackStart + 3)
-            {
-                Debug.Log("track");
-                track.time = trackStart;
-            }
-            else if (track.time == 0)
-            {
-                //track.Play();
-                track.time = trackStart;
-            }
-        }
-        if (demoDmBeats == 0)
-        {
-            if (demoDm.time >= demoDmStart + 3)
+            if (mainTrack.time >= mainTrackStart + 3)
             {
                 Debug.Log("demo");
-                demoDm.time = demoDmStart;
+                mainTrack.time = mainTrackStart;
             }
-            else if (demoDm.time == 0)
+            else if (mainTrack.time == 0)
             {
-                demoDm.Play();
-                timer -= Time.fixedDeltaTime;
+                mainTrack.Play();
+                playing = true;
+                timer -= Time.deltaTime;
             }
         }
     }

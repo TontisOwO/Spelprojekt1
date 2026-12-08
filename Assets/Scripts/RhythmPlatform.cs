@@ -14,6 +14,7 @@ public class RhythmPlatform : MonoBehaviour
     [SerializeField] private int beatCounter;
     [SerializeField] private bool startOff;
     private bool canSwitch;
+    private bool switching = false;
 
     Color halfTransparent;
 
@@ -47,23 +48,30 @@ public class RhythmPlatform : MonoBehaviour
 
     void Update()
     {
-        timer += Time.deltaTime;
-        while (timer > realFrequency && canSwitch)
+        if (gameManager.playing == true)
         {
-            timer -= realFrequency;
-            beatCounter++;
-            if ((collider.enabled && beatCounter == beatsOn) ||(!collider.enabled && beatCounter == beatsOff))
+            switching = true;
+        }
+        if (switching)
+        {
+            timer += Time.deltaTime;
+            while (timer > realFrequency && canSwitch)
             {
-                beatCounter = 0;
-                Action();
-            }
-            if (collider.enabled)
-            {
-                spriteRenderer.color = Color.white;
-            }
-            else
-            {
-                spriteRenderer.color = halfTransparent;
+                timer -= realFrequency;
+                beatCounter++;
+                if ((collider.enabled && beatCounter == beatsOn) || (!collider.enabled && beatCounter == beatsOff))
+                {
+                    beatCounter = 0;
+                    Action();
+                }
+                if (collider.enabled)
+                {
+                    spriteRenderer.color = Color.white;
+                }
+                else
+                {
+                    spriteRenderer.color = halfTransparent;
+                }
             }
         }
     }
