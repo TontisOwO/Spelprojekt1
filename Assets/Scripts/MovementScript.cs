@@ -304,7 +304,7 @@ public class MovementScript : MonoBehaviour
             }
             // VILMER :P
             //else
-            else if (myRigidbody.linearVelocityX >= -movementSpeedMax - 1 && !leaveRightWall)
+            else if (myRigidbody.linearVelocityX >= -movementSpeedMax && !leaveRightWall)
             {
                 myRigidbody.linearVelocityX = -movementSpeedMax;
             }
@@ -318,7 +318,7 @@ public class MovementScript : MonoBehaviour
             }
             // VILMER :3
             //else
-            else if (myRigidbody.linearVelocityX <= movementSpeedMax + 1 && !leaveLeftWall)
+            else if (myRigidbody.linearVelocityX <= movementSpeedMax && !leaveLeftWall)
             {
                 myRigidbody.linearVelocityX = movementSpeedMax;
             }
