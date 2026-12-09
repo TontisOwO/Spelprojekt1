@@ -31,7 +31,7 @@ Transform:
   m_GameObject: {fileID: 2554779576574263276}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.09, y: 147.16, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -247,10 +247,21 @@ MonoBehaviour:
   jumpForce: 8
   jumpReduceMulti: 1
   jumpReduceBase: 1
+  jumping: 0
+  pressingJump: 0
+  stopJump: 0
+  inputBufferTime: 0.1
+  jumpTimeMin: 0.35
   wallJumpForceX: 6
   wallJumpForceY: 6
   leaveLeftWall: 0
   leaveRightWall: 0
+  pressWallJump: 0
+  canWallJump: 0
+  doingChargeJump: 0
+  lookSwitch: 0.2
+  CameraPoint: {x: 0, y: 0}
+  lookAlteration: 7
   anim: {fileID: 6026020677441995637}
   visual: {fileID: 2257876531603992529}
   audioSource: {fileID: 4524047689649975945}

@@ -1,7 +1,5 @@
-using System.Xml;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Tilemaps;
 
 public class MovementScript : MonoBehaviour
 {
@@ -53,6 +51,7 @@ public class MovementScript : MonoBehaviour
     [Header("ChargeJump")]
 
     InputAction chargeJumpAction;
+    public bool doingChargeJump;
 
     [Header("Look")]
 
@@ -195,6 +194,7 @@ public class MovementScript : MonoBehaviour
         else
         {
             onGround = false;
+            doingChargeJump = false;
         }
 
         grounded = myRigidbody.IsTouching(contactFilters[1]);
@@ -349,6 +349,10 @@ public class MovementScript : MonoBehaviour
             else
             {
                 myRigidbody.linearVelocityX = 0;
+            }
+            if (myRigidbody.linearVelocityY > 0 && !doingChargeJump)
+            {
+                myRigidbody.linearVelocityY = 0;
             }
         }
     }

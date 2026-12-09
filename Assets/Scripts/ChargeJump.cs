@@ -12,6 +12,9 @@ public class ChargeJump : MonoBehaviour
     [SerializeField] private Animator anim;
     [SerializeField] private SpriteRenderer visual;
     [SerializeField] private float chargeJumpForce = 50;
+    InputAction moveAction;
+    InputAction chargeJumpAction;
+
     float sliderIncrement;
 
     private float BeatLength;
@@ -24,35 +27,39 @@ public class ChargeJump : MonoBehaviour
     void Start()
     {
         BeatLength = 60 / gameManager.BPM;
+
+        moveAction = InputSystem.actions.FindAction("Move");
+        chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Keyboard.current.shiftKey.wasReleasedThisFrame)
+        if (chargeJumpAction.WasReleasedThisFrame())
         {
             movementScript.canMove = true;
             if (slider.value > 0.85f)
             {
+                movementScript.doingChargeJump = true;
                 myRigidbody.linearVelocityY = chargeJumpForce;
                 myRigidbody.linearVelocityX = chargeJumpForce * facing;
             }
             slider.value = 0;
             slider.gameObject.SetActive(false);
         }
-        else if (Keyboard.current.shiftKey.isPressed && movementScript.onGround)
+        else if (chargeJumpAction.IsPressed() && movementScript.onGround)
         {
             slider.gameObject.SetActive(true);
             movementScript.canMove = false;
             slider.value += (Time.deltaTime / BeatLength);
-            if (Keyboard.current.aKey.isPressed && !Keyboard.current.dKey.isPressed)
+            if (moveAction.ReadValue<Vector2>().x < 0)
             {
                 anim.CrossFade("chargeSide", 0);
                 visual.flipX = false;
                 facing = -1;
                 //eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
             }
-            else if (Keyboard.current.dKey.isPressed && !Keyboard.current.aKey.isPressed)
+            else if (moveAction.ReadValue<Vector2>().x > 0)
             {
                 anim.CrossFade("chargeSide", 0);
                 visual.flipX = true;
