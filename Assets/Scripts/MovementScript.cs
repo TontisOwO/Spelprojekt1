@@ -298,13 +298,13 @@ public class MovementScript : MonoBehaviour
 
         if (moveAction.ReadValue<Vector2>().x < 0)
         {
-            if (myRigidbody.linearVelocityX >= -movementSpeedMax)
+            if (myRigidbody.linearVelocityX > -movementSpeedMax)
             {
                 myRigidbody.linearVelocityX -= movementSpeed * Time.deltaTime;
             }
             // VILMER :P
             //else
-            else if (myRigidbody.linearVelocityX > -movementSpeedMax && !leaveRightWall)
+            else if (myRigidbody.linearVelocityX < -movementSpeedMax && !leaveRightWall)
             {
                 myRigidbody.linearVelocityX = -movementSpeedMax;
             }
@@ -312,13 +312,13 @@ public class MovementScript : MonoBehaviour
 
         if (moveAction.ReadValue<Vector2>().x > 0)
             {
-            if (myRigidbody.linearVelocityX <= movementSpeedMax)
+            if (myRigidbody.linearVelocityX < movementSpeedMax)
             {
                 myRigidbody.linearVelocityX += movementSpeed * Time.deltaTime;
             }
             // VILMER :3
             //else
-            else if (myRigidbody.linearVelocityX < movementSpeedMax && !leaveLeftWall)
+            else if (myRigidbody.linearVelocityX > movementSpeedMax && !leaveLeftWall)
             {
                 myRigidbody.linearVelocityX = movementSpeedMax;
             }
