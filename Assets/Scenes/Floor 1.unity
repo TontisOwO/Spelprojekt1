@@ -3785,7 +3785,7 @@ BoxCollider2D:
   m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.6814115, y: 0}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3795,7 +3795,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.3628228, y: 1}
+  m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
 --- !u!249 &472523751
 AreaEffector2D:
@@ -5062,7 +5062,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d5ebac69975198b4b8b9e7e43c515127, type: 3}
+  m_Resource: {fileID: 8300000, guid: 55acf22b74c1ac84880f97d262315f93, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -5258,13 +5258,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   BPM: 95
-  introTrackBeatsUntilLoop: 0
+  introTrackBeatsUntilLoop: 16
   mainTrackBeatsUntilLoop: 96
+  beats: -2
   playing: 0
   singleBeat: {fileID: 638090456}
-  introTrack: {fileID: 0}
+  introTrack: {fileID: 638090455}
   mainTrack: {fileID: 638090454}
-  mainTrackTrigger: {fileID: 0}
+  playingMainTrack: 0
 --- !u!4 &638090458
 Transform:
   m_ObjectHideFlags: 0
@@ -8221,7 +8222,7 @@ BoxCollider2D:
   m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.5222889, y: 0.14469975}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -8231,7 +8232,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.0445778, y: 1.0450555}
+  m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
 --- !u!249 &987748449
 AreaEffector2D:
@@ -9334,6 +9335,10 @@ PrefabInstance:
       propertyPath: Beat
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 8891739716655771032, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
+      propertyPath: beatCounter
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9705,6 +9710,10 @@ PrefabInstance:
     - target: {fileID: 181671715601916322, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: startOff
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 181671715601916322, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
+      propertyPath: beatCounter
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2458729717294101015, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
       propertyPath: m_LocalScale.x
@@ -14376,7 +14385,7 @@ Transform:
   m_GameObject: {fileID: 1893351954}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.09, y: 115.1, z: 0}
+  m_LocalPosition: {x: -0.09, y: 0.53, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -16814,6 +16823,67 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &3468047785544024140
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2801759350817961033, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: gameManager
+      value: 
+      objectReference: {fileID: 638090457}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7837424739671716210, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8058783557911021690, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
+      propertyPath: m_Name
+      value: MusicTrigger
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c7f4fb2158f05da4fb662054a3badfe8, type: 3}
 --- !u!1001 &8271904288640392536
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17003,3 +17073,4 @@ SceneRoots:
   - {fileID: 232227036}
   - {fileID: 2062490832}
   - {fileID: 1448018820}
+  - {fileID: 3468047785544024140}
