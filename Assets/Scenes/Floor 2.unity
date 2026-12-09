@@ -3790,6 +3790,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 740793471169628051, guid: b0edc73faef9b334b95770a32a6d59be, type: 3}
+      propertyPath: slider
+      value: 
+      objectReference: {fileID: 1489152369}
+    - target: {fileID: 740793471169628051, guid: b0edc73faef9b334b95770a32a6d59be, type: 3}
+      propertyPath: gameManager
+      value: 
+      objectReference: {fileID: 638090457}
     - target: {fileID: 2334450775744748299, guid: b0edc73faef9b334b95770a32a6d59be, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.04
