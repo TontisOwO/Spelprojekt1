@@ -18,6 +18,10 @@ public class CameraScript : MonoBehaviour
         {
             position.y = maxHeight;
         }
+        if (position.y < minHeight)
+        {
+            position.y = minHeight;
+        }
         transform.position = position;
     }
 }

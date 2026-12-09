@@ -48,14 +48,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   BPM: 95
-  trackBeatsUntilLoop: 32
-  demoDmBeatsUntilLoop: 96
-  beatsUntilLoop: 32
-  trackStart: 171.8
-  demoDmStart: 0
+  introTrackBeatsUntilLoop: 0
+  mainTrackBeatsUntilLoop: 0
+  beats: -2
+  playing: 0
   singleBeat: {fileID: 1782298597498479697}
-  track: {fileID: 909117609794057710}
-  demoDm: {fileID: 8779213192146638053}
+  introTrack: {fileID: 0}
+  mainTrack: {fileID: 0}
+  playingMainTrack: 0
 --- !u!82 &1782298597498479697
 AudioSource:
   m_ObjectHideFlags: 0
@@ -164,7 +164,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d5ebac69975198b4b8b9e7e43c515127, type: 3}
+  m_Resource: {fileID: 8300000, guid: 55acf22b74c1ac84880f97d262315f93, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

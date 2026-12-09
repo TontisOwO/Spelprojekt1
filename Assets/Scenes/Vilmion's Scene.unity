@@ -1181,6 +1181,7 @@ MonoBehaviour:
   Beat: 1
   beatsOn: 1
   beatsOff: 1
+  beatCounter: 0
   startOff: 0
   oneWay: 0
   move: {x: 0.1, y: 0, z: 0}
@@ -1716,6 +1717,7 @@ MonoBehaviour:
   onGround: 0
   onLeftWall: 0
   onRightWall: 0
+  coyoteFrames: 0.1
   canMove: 1
   movementSpeed: 20
   movementSpeedMax: 5
@@ -1723,10 +1725,26 @@ MonoBehaviour:
   jumpForce: 8
   jumpReduceMulti: 1
   jumpReduceBase: 1
+  jumping: 0
+  pressingJump: 0
+  stopJump: 0
+  inputBufferTime: 0
+  jumpTimeMin: 0
   wallJumpForceX: 6
   wallJumpForceY: 6
   leaveLeftWall: 0
   leaveRightWall: 0
+  pressWallJump: 0
+  canWallJump: 0
+  doingChargeJump: 0
+  dontDoCollision: 0
+  lookSwitch: 0
+  CameraPoint: {x: 0, y: 0}
+  lookAlteration: 0
+  anim: {fileID: 0}
+  visual: {fileID: 0}
+  audioSource: {fileID: 0}
+  jumpSounds: []
 --- !u!50 &1245601881
 Rigidbody2D:
   serializedVersion: 5
@@ -1891,8 +1909,9 @@ MonoBehaviour:
   movementScript: {fileID: 1245601880}
   slider: {fileID: 929042062}
   myRigidbody: {fileID: 1245601881}
+  anim: {fileID: 0}
+  visual: {fileID: 0}
   chargeJumpForce: 10
-  eyes: {fileID: 1683760770}
 --- !u!1001 &1288188708
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2297,14 +2316,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   BPM: 95
-  trackBeatsUntilLoop: 32
-  demoDmBeatsUntilLoop: 16
-  beatsUntilLoop: 32
-  trackStart: 171.8
-  demoDmStart: 0
+  introTrackBeatsUntilLoop: 0
+  mainTrackBeatsUntilLoop: 0
+  beats: -2
+  playing: 0
   singleBeat: {fileID: 1378371753}
-  track: {fileID: 1378371756}
-  demoDm: {fileID: 1378371757}
+  introTrack: {fileID: 0}
+  mainTrack: {fileID: 0}
+  playingMainTrack: 0
 --- !u!4 &1378371755
 Transform:
   m_ObjectHideFlags: 0
@@ -2331,7 +2350,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d5ebac69975198b4b8b9e7e43c515127, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -2547,6 +2566,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraScript
   player: {fileID: 1245601879}
+  maxHeight: 1000
+  minHeight: -1000
   speed: 3
 --- !u!114 &1387824391
 MonoBehaviour:
