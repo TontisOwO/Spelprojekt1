@@ -199,7 +199,7 @@ public class MovementScript : MonoBehaviour
 
         grounded = myRigidbody.IsTouching(contactFilters[1]);
 
-        if (myRigidbody.IsTouching(contactFilters[0]) && canWallJump)
+        if (myRigidbody.IsTouching(contactFilters[0]))
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
@@ -212,7 +212,7 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[2]) && canWallJump)
+        if (myRigidbody.IsTouching(contactFilters[2]))
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
