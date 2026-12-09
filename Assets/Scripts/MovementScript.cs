@@ -52,6 +52,7 @@ public class MovementScript : MonoBehaviour
 
     InputAction chargeJumpAction;
     public bool doingChargeJump;
+    public bool dontDoCollision;
 
     [Header("Look")]
 
@@ -101,8 +102,10 @@ public class MovementScript : MonoBehaviour
         }
 
         InputHandling();
-
-        CollisionHandling();
+        if (!dontDoCollision)
+        {
+            CollisionHandling();
+        }
 
         if (canMove)
         {
@@ -186,6 +189,7 @@ public class MovementScript : MonoBehaviour
         {
             onGround = true;
             coyoteFramesGround = 0;
+            
         }
         else if (coyoteFramesGround < coyoteFrames)
         {
@@ -194,15 +198,20 @@ public class MovementScript : MonoBehaviour
         else
         {
             onGround = false;
-            doingChargeJump = false;
         }
 
         grounded = myRigidbody.IsTouching(contactFilters[1]);
+
+        if (grounded)
+        {
+            doingChargeJump = false;
+        }
 
         if (myRigidbody.IsTouching(contactFilters[0]))
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
+            doingChargeJump = false;
         }
         else if (coyoteFramesLeftWall < coyoteFrames)
         {
@@ -216,6 +225,7 @@ public class MovementScript : MonoBehaviour
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
+            doingChargeJump = false;
         }
         else if (coyoteFramesRightWall < coyoteFrames)
         {
@@ -228,6 +238,7 @@ public class MovementScript : MonoBehaviour
         if (myRigidbody.IsTouching(contactFilters[3]))
         {
             stopJump = true;
+            doingChargeJump = false;
         }
 
         if (onLeftWall)
@@ -304,7 +315,7 @@ public class MovementScript : MonoBehaviour
             }
             // VILMER :P
             //else
-            else if (myRigidbody.linearVelocityX < -movementSpeedMax && !leaveRightWall)
+            else if (myRigidbody.linearVelocityX < -movementSpeedMax && !leaveRightWall && !doingChargeJump)
             {
                 myRigidbody.linearVelocityX = -movementSpeedMax;
             }
@@ -318,7 +329,7 @@ public class MovementScript : MonoBehaviour
             }
             // VILMER :3
             //else
-            else if (myRigidbody.linearVelocityX > movementSpeedMax && !leaveLeftWall)
+            else if (myRigidbody.linearVelocityX > movementSpeedMax && !leaveLeftWall && !doingChargeJump)
             {
                 myRigidbody.linearVelocityX = movementSpeedMax;
             }

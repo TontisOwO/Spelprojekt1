@@ -20,6 +20,9 @@ public class ChargeJump : MonoBehaviour
     private float BeatLength;
     private int facing;
 
+    bool release;
+    float releaseTimer;
+
     //Remove when proper sprites are implemented
     //[SerializeField] public GameObject eyes;
     //  
@@ -41,6 +44,8 @@ public class ChargeJump : MonoBehaviour
             if (slider.value > 0.85f)
             {
                 movementScript.doingChargeJump = true;
+                movementScript.dontDoCollision = true;
+                release = true;
                 myRigidbody.linearVelocityY = chargeJumpForce;
                 myRigidbody.linearVelocityX = chargeJumpForce * facing;
             }
@@ -77,6 +82,16 @@ public class ChargeJump : MonoBehaviour
         {
             slider.gameObject.SetActive(false);
             slider.value = 0;
+        }
+        if (release)
+        {
+            releaseTimer += Time.deltaTime;
+            if (releaseTimer > 0.1f)
+            {
+                release = false;
+                releaseTimer = 0;
+                movementScript.dontDoCollision = false;
+            }
         }
     }
 }
