@@ -3596,6 +3596,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player
       objectReference: {fileID: 0}
+    - target: {fileID: 2554779576574263276, guid: b0edc73faef9b334b95770a32a6d59be, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 6213719416918357266, guid: b0edc73faef9b334b95770a32a6d59be, type: 3}
       propertyPath: movementSpeedMax
       value: 5.1
