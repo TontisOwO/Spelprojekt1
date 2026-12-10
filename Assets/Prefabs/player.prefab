@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 4524047689649975945}
   m_Layer: 0
   m_Name: player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -259,6 +259,7 @@ MonoBehaviour:
   pressWallJump: 0
   canWallJump: 0
   doingChargeJump: 0
+  dontDoCollision: 0
   lookSwitch: 0.2
   CameraPoint: {x: 0, y: 0}
   lookAlteration: 7
