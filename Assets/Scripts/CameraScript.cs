@@ -3,6 +3,7 @@ using UnityEngine;
 public class CameraScript : MonoBehaviour
 {
     [SerializeField] MovementScript player;
+    [SerializeField] DialogueManager dialogueManager;
     [SerializeField] float maxHeight = 1000;
     [SerializeField] float minHeight = -1000;
 

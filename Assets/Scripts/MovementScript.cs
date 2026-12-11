@@ -6,8 +6,9 @@ public class MovementScript : MonoBehaviour
     float value;
     Rigidbody2D myRigidbody;
     // VILMER :S
-    ChargeJump chargeJump;
+    public ChargeJump chargeJump;
     //
+
     [Header("Collision")]
 
     [SerializeField] ContactFilter2D[] contactFilters = new ContactFilter2D[4];

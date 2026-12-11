@@ -14,6 +14,7 @@ public class ChargeJump : MonoBehaviour
     [SerializeField] private float chargeJumpForce = 50;
     InputAction moveAction;
     InputAction chargeJumpAction;
+    public bool canMove;
 
     float sliderIncrement;
 
@@ -38,46 +39,50 @@ public class ChargeJump : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (chargeJumpAction.WasReleasedThisFrame())
+        if (canMove)
         {
-            movementScript.canMove = true;
-            if (slider.value > 0.85f)
+            if (chargeJumpAction.WasReleasedThisFrame())
             {
-                movementScript.doingChargeJump = true;
-                movementScript.dontDoCollision = true;
-                release = true;
-                myRigidbody.linearVelocityY = chargeJumpForce;
-                myRigidbody.linearVelocityX = chargeJumpForce * facing;
+                movementScript.canMove = true;
+                if (slider.value > 0.85f)
+                {
+                    movementScript.doingChargeJump = true;
+                    movementScript.dontDoCollision = true;
+                    release = true;
+                    myRigidbody.linearVelocityY = chargeJumpForce;
+                    myRigidbody.linearVelocityX = chargeJumpForce * facing;
+                }
+                slider.value = 0;
+                slider.gameObject.SetActive(false);
             }
-            slider.value = 0;
-            slider.gameObject.SetActive(false);
+            else if (chargeJumpAction.IsPressed() && movementScript.onGround)
+            {
+                slider.gameObject.SetActive(true);
+                movementScript.canMove = false;
+                slider.value += (Time.deltaTime / BeatLength);
+                if (moveAction.ReadValue<Vector2>().x < 0)
+                {
+                    anim.CrossFade("chargeSide", 0);
+                    visual.flipX = false;
+                    facing = -1;
+                    //eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
+                }
+                else if (moveAction.ReadValue<Vector2>().x > 0)
+                {
+                    anim.CrossFade("chargeSide", 0);
+                    visual.flipX = true;
+                    facing = 1;
+                    //eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
+                }
+                else
+                {
+                    anim.CrossFade("chargeUp", 0);
+                    facing = 0;
+                    //eyes.transform.position = transform.position;
+                }
+            }
         }
-        else if (chargeJumpAction.IsPressed() && movementScript.onGround)
-        {
-            slider.gameObject.SetActive(true);
-            movementScript.canMove = false;
-            slider.value += (Time.deltaTime / BeatLength);
-            if (moveAction.ReadValue<Vector2>().x < 0)
-            {
-                anim.CrossFade("chargeSide", 0);
-                visual.flipX = false;
-                facing = -1;
-                //eyes.transform.position = new Vector2(transform.position.x - 0.4f, transform.position.y);
-            }
-            else if (moveAction.ReadValue<Vector2>().x > 0)
-            {
-                anim.CrossFade("chargeSide", 0);
-                visual.flipX = true;
-                facing = 1;
-                //eyes.transform.position = new Vector2(transform.position.x + 0.4f, transform.position.y);
-            }
-            else
-            {
-                anim.CrossFade("chargeUp", 0);
-                facing = 0;
-                //eyes.transform.position = transform.position;
-            }
-        }
+        
         if (!movementScript.onGround)
         {
             slider.gameObject.SetActive(false);
