@@ -5516,7 +5516,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: e7acb61a6fbea724d8b5bcc1310a3abb, type: 3}
+  m_Resource: {fileID: 8300000, guid: 6a3efbbf118877d408137eae29ee8d18, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -16093,6 +16093,11 @@ PrefabInstance:
       addedObject: {fileID: 641526152}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
+--- !u!61 &1945268973 stripped
+BoxCollider2D:
+  m_CorrespondingSourceObject: {fileID: 2366234889588714991, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
+  m_PrefabInstance: {fileID: 1945268972}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1959281336
 GameObject:
   m_ObjectHideFlags: 0
@@ -18358,6 +18363,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2001863507465538594, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
+      propertyPath: theSlope
+      value: 
+      objectReference: {fileID: 1945268973}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.7

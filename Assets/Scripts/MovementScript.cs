@@ -17,6 +17,7 @@ public class MovementScript : MonoBehaviour
 
     private float coyoteFramesGround, coyoteFramesLeftWall, coyoteFramesRightWall;
     [SerializeField] private float coyoteFrames = 0.1f;
+    [SerializeField] private Collider2D theSlope;
 
     [Header("Movement")]
 
@@ -131,7 +132,7 @@ public class MovementScript : MonoBehaviour
             }
         }
         //
-        if (grounded)
+        if (theSlope != null && myRigidbody.IsTouching(theSlope))
         {
             myRigidbody.gravityScale = 0;
         }
@@ -158,12 +159,12 @@ public class MovementScript : MonoBehaviour
                 visual.flipX = true;
             }
 
-            if (onLeftWall && !grounded && !pressWallJump)
+            if (onLeftWall && !grounded)
             {
                 visual.flipX = false;
                 anim.CrossFade("wall", 0);
             }
-            else if (onRightWall && !grounded && !pressWallJump)
+            else if (onRightWall && !grounded)
             {
                 visual.flipX = true;
                 anim.CrossFade("wall", 0);
