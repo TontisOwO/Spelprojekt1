@@ -41,6 +41,7 @@ public class MovementScript : MonoBehaviour
     float releasedJump;
     [SerializeField] float inputBufferTime;
     [SerializeField] float jumpTimeMin;
+    [SerializeField] float gravityScale;
 
     [Header("WallJumping")]
 
@@ -66,7 +67,7 @@ public class MovementScript : MonoBehaviour
 
     [SerializeField] Animator anim;
     [SerializeField] SpriteRenderer visual;
-    bool grounded;
+    public bool grounded;
 
     [Header("Audio")]
     [SerializeField] AudioSource audioSource;
@@ -107,14 +108,14 @@ public class MovementScript : MonoBehaviour
         {
             CollisionHandling();
         }
-
+        
         if (canMove)
         {
             MovementHandling();
         }
         // VILMER :U
         // This is mostly a copy of the deceleration code, but I didn't want to mess with your script too much so I'll leave making it into a proper function to you.
-        else if (onGround)
+        else if (grounded)
         {
             if (myRigidbody.linearVelocityX > 0 + movementDeceleration * Time.deltaTime)
             {
@@ -130,6 +131,14 @@ public class MovementScript : MonoBehaviour
             }
         }
         //
+        if (grounded)
+        {
+            myRigidbody.gravityScale = 0;
+        }
+        else
+        {
+            myRigidbody.gravityScale = gravityScale;
+        }
         JumpHandlingP2();
         SimpleAnimationHandling();
 
@@ -138,7 +147,7 @@ public class MovementScript : MonoBehaviour
 
     private void SimpleAnimationHandling()
     {
-        if (!(chargeJumpAction.IsPressed() && onGround))
+        if (!(chargeJumpAction.IsPressed() && grounded))
         {
             if (myRigidbody.linearVelocityX < -1)
             {
@@ -149,12 +158,12 @@ public class MovementScript : MonoBehaviour
                 visual.flipX = true;
             }
 
-            if (onLeftWall && !onGround)
+            if (onLeftWall && !grounded && !pressWallJump)
             {
                 visual.flipX = false;
                 anim.CrossFade("wall", 0);
             }
-            else if (onRightWall && !onGround)
+            else if (onRightWall && !grounded && !pressWallJump)
             {
                 visual.flipX = true;
                 anim.CrossFade("wall", 0);
@@ -208,7 +217,7 @@ public class MovementScript : MonoBehaviour
             doingChargeJump = false;
         }
 
-        if (myRigidbody.IsTouching(contactFilters[0]))
+        if (myRigidbody.IsTouching(contactFilters[0]) && coyoteFramesLeftWall >= coyoteFrames)
         {
             onLeftWall = true;
             coyoteFramesLeftWall = 0;
@@ -222,7 +231,7 @@ public class MovementScript : MonoBehaviour
         {
             onLeftWall = false;
         }
-        if (myRigidbody.IsTouching(contactFilters[2]))
+        if (myRigidbody.IsTouching(contactFilters[2]) && coyoteFramesRightWall >= coyoteFrames)
         {
             onRightWall = true;
             coyoteFramesRightWall = 0;
@@ -370,7 +379,7 @@ public class MovementScript : MonoBehaviour
     }
     private void JumpHandling() 
     {
-        if (pressingJump && onGround && !jumping && !chargeJumpAction.IsPressed())
+        if (pressingJump && onGround && !jumping && !chargeJumpAction.IsPressed() && !pressWallJump)
         {
             myRigidbody.linearVelocityY = jumpForce;
             jumpTime = 0;
@@ -394,9 +403,9 @@ public class MovementScript : MonoBehaviour
             {
                 jumpTime = jumpTimeMin;
             }
-            if (jumpForce - jumpTime * myRigidbody.gravityScale * (9.81f / jumpReduceMulti) >= 0)
+            if (jumpForce - jumpTime * gravityScale * (9.81f / jumpReduceMulti) >= 0)
             {
-                myRigidbody.linearVelocityY -= jumpForce - jumpTime * myRigidbody.gravityScale * (9.81f / jumpReduceMulti);
+                myRigidbody.linearVelocityY -= jumpForce - jumpTime * gravityScale * (9.81f / jumpReduceMulti);
             }
         }
         if (!pressingJump)
