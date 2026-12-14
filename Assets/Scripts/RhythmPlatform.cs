@@ -88,17 +88,17 @@ public class RhythmPlatform : MonoBehaviour
 
     protected virtual void Action()
     {
-        //if (oneWay)
-        //{
-        //    if (!collider.enabled)
-        //    {
-        //        canSwitch = true;
-        //    }
-        //    if (entered)
-        //    {
-        //        canSwitch = false;
-        //    }
-        //}
+        /*if (oneWay)
+        {
+            if (!collider.enabled)
+            {
+                canSwitch = true;
+            }
+            if (entered)
+            {
+                canSwitch = false;
+            }
+        }*/
         collider.enabled = !collider.enabled;
     }
 
