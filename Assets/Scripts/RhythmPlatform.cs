@@ -4,6 +4,7 @@ public class RhythmPlatform : MonoBehaviour
 {
     [SerializeField] private BoxCollider2D collider, trigger;
     private SpriteRenderer spriteRenderer;
+    [SerializeField] Sprite PlatformOn, PlatformOff;
     [SerializeField] private GameManager gameManager;
 
     [SerializeField] private Vector2 indent = new Vector2(0.2f, 0.2f);
@@ -61,11 +62,25 @@ public class RhythmPlatform : MonoBehaviour
                 }
                 if (collider.enabled)
                 {
-                    spriteRenderer.color = Color.white;
+                    if (PlatformOff != null && PlatformOn != null)
+                    {
+                        spriteRenderer.sprite = PlatformOn;
+                    }
+                    else
+                    {
+                        spriteRenderer.color = Color.white;
+                    }
                 }
                 else
                 {
-                    spriteRenderer.color = halfTransparent;
+                    if (PlatformOff != null && PlatformOn != null)
+                    {
+                        spriteRenderer.sprite = PlatformOff;
+                    }
+                    else
+                    {
+                        spriteRenderer.color = halfTransparent;
+                    }
                 }
             }
         }
