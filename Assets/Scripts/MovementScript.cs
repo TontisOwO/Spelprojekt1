@@ -357,7 +357,7 @@ public class MovementScript : MonoBehaviour
         {
             //chargeJump.eyes.transform.position = transform.position;
         }
-        if (onGround && moveAction.ReadValue<Vector2>().x == 0)
+        if ((onGround && moveAction.ReadValue<Vector2>().x == 0) || (moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX > 0 && onGround) || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX < 0 && onGround))
         {
             if (myRigidbody.linearVelocityX > 0 + movementDeceleration * Time.deltaTime)
             {
@@ -371,7 +371,7 @@ public class MovementScript : MonoBehaviour
             {
                 myRigidbody.linearVelocityX = 0;
             }
-            if (myRigidbody.linearVelocityY > 0 && !doingChargeJump)
+            if (moveAction.ReadValue<Vector2>().x == 0 && myRigidbody.linearVelocityY > 0 && !doingChargeJump)
             {
                 myRigidbody.linearVelocityY = 0;
             }
