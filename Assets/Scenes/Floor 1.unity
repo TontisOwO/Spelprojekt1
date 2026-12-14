@@ -18373,7 +18373,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.14
+      value: 116.7
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -18411,10 +18411,6 @@ PrefabInstance:
       propertyPath: slider
       value: 
       objectReference: {fileID: 1489152369}
-    - target: {fileID: 3743426901106190428, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
-      propertyPath: canMove
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3743426901106190428, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: gameManager
       value: 

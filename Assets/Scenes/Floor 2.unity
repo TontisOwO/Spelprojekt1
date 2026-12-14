@@ -9319,7 +9319,7 @@ PrefabInstance:
       objectReference: {fileID: 136596307}
     - target: {fileID: 7036581745053075068, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: minHeight
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7036581745053075068, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: dialogueManager
@@ -9331,7 +9331,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8058083831804893746, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8058083831804893746, guid: 59e496866175ccf4e8bf48e48ed83580, type: 3}
       propertyPath: m_LocalPosition.z

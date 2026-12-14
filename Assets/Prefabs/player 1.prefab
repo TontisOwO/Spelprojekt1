@@ -456,6 +456,7 @@ MonoBehaviour:
   onLeftWall: 0
   onRightWall: 0
   coyoteFrames: 0.1
+  theSlope: {fileID: 0}
   canMove: 1
   movementSpeed: 20
   movementSpeedMax: 5.2
@@ -477,6 +478,7 @@ MonoBehaviour:
   canWallJump: 0
   doingChargeJump: 0
   dontDoCollision: 0
+  chargeJumpIsPressed: 0
   lookSwitch: 0.2
   CameraPoint: {x: 0, y: 0}
   lookAlteration: 7
@@ -508,7 +510,7 @@ MonoBehaviour:
   anim: {fileID: 5103888766116590273}
   visual: {fileID: 8432246026654913383}
   chargeJumpForce: 10
-  canMove: 0
+  canMove: 1
 --- !u!82 &27819235935118656
 AudioSource:
   m_ObjectHideFlags: 0
