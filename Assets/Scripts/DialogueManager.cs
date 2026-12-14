@@ -34,41 +34,52 @@ public class DialogueManager : MonoBehaviour
         {
             if (!dialogues[currentDialogue].complete)
             {
-                if (dialogues[currentDialogue].DialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
                 {
-                    textBox.text = $"???: {dialogues[currentDialogue].DialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
                 }
-                else if (dialogues[currentDialogue].DialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
+                else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
                 {
-                    textBox.text = $"{dialogues[currentDialogue].DialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
                 }
                 else
                 {
-                    textBox.text = $"{dialogues[currentDialogue].DialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].DialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
                 }
             }
             else
             {
-                if (dialogues[currentDialogue].DialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
                 {
-                    textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
                 }
-                else if (dialogues[currentDialogue].DialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
                 {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
                 }
                 else
                 {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].DialogueLine}";
+                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
                 }
             }
             if (dialogueSwitchInput.WasPressedThisFrame())
             {
                 currentSubDialogue++;
-                if (currentSubDialogue >= dialogues[currentDialogue].DialogueLines.Length)
+                if (!dialogues[currentDialogue].complete)
+                {
+                    if (currentSubDialogue >= dialogues[currentDialogue].dialogueLines.Length)
+                    {
+                        currentSubDialogue = 0;
+                        dialogues[currentDialogue].complete = true;
+                        textBox.text = "";
+                        inDialogue = false;
+                        Player.canMove = true;
+                        Player.chargeJump.canMove = true;
+                    }
+                }
+                else if (currentSubDialogue >= dialogues[currentDialogue].shortDialogueLines.Length)
                 {
                     currentSubDialogue = 0;
-                    dialogues[currentDialogue].complete = true;
                     textBox.text = "";
                     inDialogue = false;
                     Player.canMove = true;
@@ -80,15 +91,16 @@ public class DialogueManager : MonoBehaviour
 
     [Serializable] internal class Dialogue
     {
+        [SerializeField] string dialogueName;
         public bool doing;
         public bool complete;
-        public OwnedString[] DialogueLines;
+        public OwnedString[] dialogueLines;
         public OwnedString[] shortDialogueLines;
     }
 
     [Serializable] internal class OwnedString
     {
-        public string DialogueLine;
+        public string dialogueLine;
         public Ownership ownedBy;
     }
 }
