@@ -14,7 +14,7 @@ public class ChargeJump : MonoBehaviour
     [SerializeField] private float chargeJumpForce = 50;
     InputAction moveAction;
     InputAction chargeJumpAction;
-    public bool canMove;
+    public bool canMove = true;
 
     float sliderIncrement;
 
@@ -39,8 +39,9 @@ public class ChargeJump : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (1 == 1 /*canMove*/)
+        if (canMove)
         {
+            movementScript.chargeJumpIsPressed = chargeJumpAction.IsPressed();
             if (chargeJumpAction.WasReleasedThisFrame())
             {
                 movementScript.canMove = true;

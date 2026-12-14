@@ -53,9 +53,9 @@ public class MovementScript : MonoBehaviour
 
     [Header("ChargeJump")]
 
-    InputAction chargeJumpAction;
     public bool doingChargeJump;
     public bool dontDoCollision;
+    public bool chargeJumpIsPressed;
 
     [Header("Look")]
 
@@ -89,7 +89,6 @@ public class MovementScript : MonoBehaviour
         //
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
-        chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
     }
 
     void Update()
@@ -148,7 +147,7 @@ public class MovementScript : MonoBehaviour
 
     private void SimpleAnimationHandling()
     {
-        if (!(chargeJumpAction.IsPressed() && grounded))
+        if (!(chargeJumpIsPressed && grounded))
         {
             if (myRigidbody.linearVelocityX < -1)
             {
@@ -282,7 +281,7 @@ public class MovementScript : MonoBehaviour
         {
             pressingJump = false;
         }
-        if (!chargeJumpAction.IsPressed() && grounded /*&& moveAction.ReadValue<Vector2>().x == 0*/)
+        if (!chargeJumpIsPressed && grounded /*&& moveAction.ReadValue<Vector2>().x == 0*/)
         {
             if (moveAction.ReadValue<Vector2>().y < 0)
             {
@@ -380,7 +379,7 @@ public class MovementScript : MonoBehaviour
     }
     private void JumpHandling() 
     {
-        if (pressingJump && onGround && !jumping && !chargeJumpAction.IsPressed() && !pressWallJump)
+        if (pressingJump && onGround && !jumping && !chargeJumpIsPressed && !pressWallJump)
         {
             myRigidbody.linearVelocityY = jumpForce;
             jumpTime = 0;
