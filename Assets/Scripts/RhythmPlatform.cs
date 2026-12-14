@@ -50,7 +50,7 @@ public class RhythmPlatform : MonoBehaviour
         if (gameManager.playing == true)
         {
             timer += Time.deltaTime;
-            while (timer > realFrequency && canSwitch)
+            while (timer > realFrequency && canSwitch && realFrequency > 0)
             {
                 timer -= realFrequency;
                 beatCounter++;

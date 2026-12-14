@@ -39,7 +39,7 @@ public class ChargeJump : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (canMove)
+        if (1 == 1 /*canMove*/)
         {
             if (chargeJumpAction.WasReleasedThisFrame())
             {
@@ -55,7 +55,7 @@ public class ChargeJump : MonoBehaviour
                 slider.value = 0;
                 slider.gameObject.SetActive(false);
             }
-            else if (chargeJumpAction.IsPressed() && movementScript.onGround)
+            else if (chargeJumpAction.IsPressed() && movementScript.grounded)
             {
                 slider.gameObject.SetActive(true);
                 movementScript.canMove = false;
@@ -83,7 +83,7 @@ public class ChargeJump : MonoBehaviour
             }
         }
         
-        if (!movementScript.onGround)
+        if (!movementScript.grounded)
         {
             slider.gameObject.SetActive(false);
             slider.value = 0;
