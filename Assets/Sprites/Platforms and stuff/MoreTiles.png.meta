@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: 7de2f569be388664186cdb9779cbe05f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5856870558985344633
+    second: MoreTiles_0
+  - first:
+      213: 5449236117264591168
+    second: MoreTiles_1
+  - first:
+      213: -8022261030868143667
+    second: MoreTiles_2
+  - first:
+      213: 6716097818389118216
+    second: MoreTiles_3
+  - first:
+      213: 9028610271318837166
+    second: MoreTiles_4
+  - first:
+      213: -6544669150857845462
+    second: MoreTiles_5
+  - first:
+      213: 6910342839809379303
+    second: MoreTiles_6
+  - first:
+      213: -1273973920751850436
+    second: MoreTiles_7
+  - first:
+      213: -6112737999047376803
+    second: MoreTiles_8
+  - first:
+      213: 8194445505566728295
+    second: MoreTiles_9
+  - first:
+      213: -1416987311212243531
+    second: MoreTiles_10
+  - first:
+      213: -4384907059832092252
+    second: MoreTiles_11
+  - first:
+      213: -7330112019261585269
+    second: MoreTiles_12
+  - first:
+      213: 2467014297625537988
+    second: MoreTiles_13
+  - first:
+      213: -4091236940592538761
+    second: MoreTiles_14
+  - first:
+      213: -1639396431209410578
+    second: MoreTiles_15
+  - first:
+      213: 560463162602225405
+    second: MoreTiles_16
+  - first:
+      213: -1484006259794484704
+    second: MoreTiles_17
+  - first:
+      213: -2911881444897013199
+    second: MoreTiles_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MoreTiles_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1781
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976d3cb0eb8c74150800000000000000
+      internalID: 5856870558985344633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1781
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049e8ca90639f9b40800000000000000
+      internalID: 5449236117264591168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1781
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc135af98143ba090800000000000000
+      internalID: -8022261030868143667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_3
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1781
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dfbd5e16f543d50800000000000000
+      internalID: 6716097818389118216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_4
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1265
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea70765c4311c4d70800000000000000
+      internalID: 9028610271318837166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_5
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1512
+        width: 256
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2529aa151aac25a0800000000000000
+      internalID: -6544669150857845462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1646
+        width: 256
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb8003433876ef50800000000000000
+      internalID: 6910342839809379303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_7
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1646
+        width: 256
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c6978087fe15ee0800000000000000
+      internalID: -1273973920751850436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_8
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1512
+        width: 256
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50cfb13d213b2ba0800000000000000
+      internalID: -6112737999047376803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1281
+        width: 256
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760e99275c488b170800000000000000
+      internalID: 8194445505566728295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_10
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1386
+        width: 256
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b555f74c89d55ce0800000000000000
+      internalID: -1416987311212243531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_11
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1282
+        width: 256
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a90b95e24ea523c0800000000000000
+      internalID: -4384907059832092252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 969
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88871084f5364a90800000000000000
+      internalID: -7330112019261585269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_13
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 969
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cda7c1de689c3220800000000000000
+      internalID: 2467014297625537988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_14
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 969
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b9608cda10937c0800000000000000
+      internalID: -4091236940592538761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_15
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 969
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef48b7b1a1bf39e0800000000000000
+      internalID: -1639396431209410578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_16
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 480
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfef894e64a27c700800000000000000
+      internalID: 560463162602225405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_17
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 724
+        width: 256
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0226e785b20c76be0800000000000000
+      internalID: -1484006259794484704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MoreTiles_18
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 724
+        width: 256
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132ccd0f04be697d0800000000000000
+      internalID: -2911881444897013199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 767afa10e49a88d40b08f29e7563c721
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MoreTiles_0: 5856870558985344633
+      MoreTiles_1: 5449236117264591168
+      MoreTiles_10: -1416987311212243531
+      MoreTiles_11: -4384907059832092252
+      MoreTiles_12: -7330112019261585269
+      MoreTiles_13: 2467014297625537988
+      MoreTiles_14: -4091236940592538761
+      MoreTiles_15: -1639396431209410578
+      MoreTiles_16: 560463162602225405
+      MoreTiles_17: -1484006259794484704
+      MoreTiles_18: -2911881444897013199
+      MoreTiles_2: -8022261030868143667
+      MoreTiles_3: 6716097818389118216
+      MoreTiles_4: 9028610271318837166
+      MoreTiles_5: -6544669150857845462
+      MoreTiles_6: 6910342839809379303
+      MoreTiles_7: -1273973920751850436
+      MoreTiles_8: -6112737999047376803
+      MoreTiles_9: 8194445505566728295
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
