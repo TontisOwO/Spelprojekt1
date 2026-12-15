@@ -738,12 +738,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   audioSource: {fileID: 6364896502847237398}
   footsteps:
-  - {fileID: 8300000, guid: eeff4fde5379e9e4b84cc22831dc5e30, type: 3}
-  - {fileID: 8300000, guid: aa2003c788c59114a9119ed3b6fece2e, type: 3}
-  - {fileID: 8300000, guid: 8b9a91858490dac45bd57aff08a4651d, type: 3}
-  - {fileID: 8300000, guid: 1dbd41329605e0c40a48d681ce3b2a1f, type: 3}
-  - {fileID: 8300000, guid: a298370e5b33b8e438246771eb2bb682, type: 3}
-  - {fileID: 8300000, guid: dcbcdb39da1bcbd4c921abde5c70209f, type: 3}
+  - {fileID: 8300000, guid: d461c5a7632956f4887b08916e806c22, type: 3}
+  - {fileID: 8300000, guid: 5784abfaf07898c4bae6d1c3c7948162, type: 3}
+  - {fileID: 8300000, guid: 8481d9fe9c5c569448b0b4b615569115, type: 3}
+  - {fileID: 8300000, guid: ecd9d2d56329ed24a8ac9404a82f9a38, type: 3}
+  - {fileID: 8300000, guid: f47ba187e11d0ab4e8f2efd02236319f, type: 3}
+  - {fileID: 8300000, guid: 0edd465f01faee54bb55f6d4d519d265, type: 3}
 --- !u!82 &6364896502847237398
 AudioSource:
   m_ObjectHideFlags: 0
