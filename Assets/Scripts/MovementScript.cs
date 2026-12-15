@@ -80,7 +80,14 @@ public class MovementScript : MonoBehaviour
         for (int i = 0; i < 4; i++)
         {
             contactFilters[i].SetNormalAngle(90 * i - 45, 90 * i + 45);
-            contactFilters[i].SetLayerMask(LayerMask.GetMask("Ground"));
+            if (i == 1 || i == 3)
+            {
+                contactFilters[i].SetLayerMask(LayerMask.GetMask("Ground", "PureFloor"));
+            }
+            else
+            {
+                contactFilters[i].SetLayerMask(LayerMask.GetMask("Ground"));
+            }
             contactFilters[i].useTriggers = false;
         }
         myRigidbody = GetComponent<Rigidbody2D>();

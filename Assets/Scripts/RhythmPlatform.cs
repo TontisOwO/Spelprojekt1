@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class RhythmPlatform : MonoBehaviour
 {
-    [SerializeField] private BoxCollider2D collider, trigger;
+    [SerializeField] private BoxCollider2D myCollider, trigger;
     private SpriteRenderer spriteRenderer;
     [SerializeField] Sprite PlatformOn, PlatformOff;
     [SerializeField] private GameManager gameManager;
@@ -30,10 +30,10 @@ public class RhythmPlatform : MonoBehaviour
     void Start()
     {
         gameManager = FindFirstObjectByType<GameManager>();
-        trigger.size = collider.size - indent / transform.localScale;
+        trigger.size = myCollider.size - indent / transform.localScale;
         canSwitch = true;
-        if (startOff) { collider.enabled = false; }
-        if (collider.enabled)
+        if (startOff) { myCollider.enabled = false; }
+        if (myCollider.enabled)
         {
             spriteRenderer.color = Color.white;
         }
@@ -55,12 +55,12 @@ public class RhythmPlatform : MonoBehaviour
             {
                 timer -= realFrequency;
                 beatCounter++;
-                if ((collider.enabled && beatCounter == beatsOn) || (!collider.enabled && beatCounter == beatsOff))
+                if ((myCollider.enabled && beatCounter == beatsOn) || (!myCollider.enabled && beatCounter == beatsOff))
                 {
                     beatCounter = 0;
                     Action();
                 }
-                if (collider.enabled)
+                if (myCollider.enabled)
                 {
                     if (PlatformOff != null && PlatformOn != null)
                     {
@@ -99,7 +99,7 @@ public class RhythmPlatform : MonoBehaviour
                 canSwitch = false;
             }
         }*/
-        collider.enabled = !collider.enabled;
+        myCollider.enabled = !myCollider.enabled;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
