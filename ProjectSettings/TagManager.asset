@@ -46,5 +46,8 @@ TagManager:
   - name: Shadow
     uniqueID: 3512218649
     locked: 0
+  - name: Screen cover
+    uniqueID: 1149882713
+    locked: 0
   m_RenderingLayers:
   - Default
