@@ -172,8 +172,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11782f588330caf47abeb386b791aad7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RhythmPlatform
-  collider: {fileID: 4945631188783053205}
+  myCollider: {fileID: 4945631188783053205}
   trigger: {fileID: 1455283330629868238}
+  PlatformOn: {fileID: 0}
+  PlatformOff: {fileID: 0}
   gameManager: {fileID: 0}
   indent: {x: 0.2, y: 0.2}
   timer: 0
@@ -182,6 +184,7 @@ MonoBehaviour:
   Beat: 1
   beatsOn: 1
   beatsOff: 1
+  beatCounter: 0
   startOff: 0
   oneWay: 1
 --- !u!61 &1455283330629868238
