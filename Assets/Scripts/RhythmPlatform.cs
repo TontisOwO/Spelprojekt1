@@ -57,6 +57,7 @@ public class RhythmPlatform : MonoBehaviour
         }
         BPM = gameManager.BPM;
         realFrequency = 60 * Beat / BPM;
+        //timer = gameManager.data.timer;
         timer -= startOffset;
     }
 

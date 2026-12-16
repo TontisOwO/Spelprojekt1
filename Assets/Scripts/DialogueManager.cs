@@ -19,6 +19,7 @@ public class DialogueManager : MonoBehaviour
     MovementScript Player;
     public int currentDialogue;
     [SerializeField] int currentSubDialogue;
+    bool stopDialogue;
 
     InputAction dialogueSwitchInput;
 
@@ -70,21 +71,25 @@ public class DialogueManager : MonoBehaviour
                     if (currentSubDialogue >= dialogues[currentDialogue].dialogueLines.Length)
                     {
                         currentSubDialogue = 0;
-                        dialogues[currentDialogue].complete = true;
                         textBox.text = "";
-                        inDialogue = false;
-                        Player.canMove = true;
-                        Player.chargeJump.canMove = true;
+                        dialogues[currentDialogue].complete = true;
+                        
+                        stopDialogue = true;
                     }
                 }
                 else if (currentSubDialogue >= dialogues[currentDialogue].shortDialogueLines.Length)
                 {
                     currentSubDialogue = 0;
                     textBox.text = "";
-                    inDialogue = false;
-                    Player.canMove = true;
-                    Player.chargeJump.canMove = true;
+
+                    stopDialogue = true;
                 }
+            }
+            if (stopDialogue && dialogueSwitchInput.WasReleasedThisFrame())
+            {
+                inDialogue = false;
+                Player.canMove = true;
+                Player.chargeJump.canMove = true;
             }
         }
     }

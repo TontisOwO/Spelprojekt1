@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
-    [SerializeField] Data data;
+    [SerializeField] public Data data;
 
     public float BPM;
     [SerializeField] private int introTrackBeatsUntilLoop;
@@ -40,6 +40,7 @@ public class GameManager : MonoBehaviour
             if (beats == currentTrackBeatsUntilLoop)
             {
                 beats = 0;
+                data.timer = 0;
             }
         }
         if (beats == 0)
@@ -48,6 +49,7 @@ public class GameManager : MonoBehaviour
             {
                 currentTrackBeatsUntilLoop = mainTrackBeatsUntilLoop;
                 mainTrack.Play();
+                data.pastIntro = true;
             }
             else if (!playingMainTrack && (introTrack.time > 3 || introTrack.time == 0))
             {

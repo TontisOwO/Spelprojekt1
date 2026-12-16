@@ -4,4 +4,5 @@ using UnityEngine;
 public class Data : ScriptableObject
 {
     public float timer;
+    public bool pastIntro;
 }
