@@ -95,7 +95,6 @@ public class DialogueManager : MonoBehaviour
         Player.chargeJump.canMove = false;
         inDialogue = true;
         currentDialogue = dialogueNumber;
-        Debug.Log("chosen dialogue:" + dialogueNumber);
     }
 
     [Serializable] internal class Dialogue
