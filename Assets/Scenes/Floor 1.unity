@@ -9158,7 +9158,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.1249999
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalScale.y
@@ -9170,11 +9170,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.26679218
+      value: -0.26
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.22059858
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11671,7 +11671,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  value: 0
+  dialogueManager: {fileID: 0}
+  dialogueNumber: 0
 --- !u!212 &1241037105
 SpriteRenderer:
   serializedVersion: 2
@@ -18694,7 +18695,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  value: 0
+  dialogueManager: {fileID: 0}
+  dialogueNumber: 0
 --- !u!1 &1959281336
 GameObject:
   m_ObjectHideFlags: 0
@@ -21886,11 +21888,11 @@ PrefabInstance:
       objectReference: {fileID: 1945268973}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.38
+      value: -2.1
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.08
+      value: 116.1
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
