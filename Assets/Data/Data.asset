@@ -12,3 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddeac9b5c342dc64a8721029a7a1fd3d, type: 3}
   m_Name: Data
   m_EditorClassIdentifier: Assembly-CSharp::Data
+  timer: 0
