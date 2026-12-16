@@ -2838,8 +2838,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 0}
-  dialogueNumber: 0
+  dialogueManager: {fileID: 1997736842}
+  dialogueNumber: 1
 --- !u!1001 &565869024
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3684,7 +3684,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1
+      value: -2.27
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6199,14 +6199,14 @@ RectTransform:
   m_GameObject: {fileID: 1133802203}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.05, y: 0.05, z: 0.05}
+  m_LocalScale: {x: 0.04, y: 0.04, z: 0.04}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 625889681}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -967.78, y: -531.96}
+  m_AnchoredPosition: {x: -966.81, y: -531.96}
   m_SizeDelta: {x: 277.2117, y: 107.3986}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1159366625
@@ -10118,11 +10118,41 @@ MonoBehaviour:
       ownedBy: 3
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
-  - dialogueName: 
+  - dialogueName: The Tower's Power
     doing: 0
     complete: 0
-    dialogueLines: []
-    shortDialogueLines: []
+    dialogueLines:
+    - dialogueLine: Thanks for the help.
+      ownedBy: 3
+    - dialogueLine: I doubt I would've made it this high if I hadn't seen how you
+        did the climb.
+      ownedBy: 3
+    - dialogueLine: Really? I wasn't feeling too impressed with myself. I just followed
+        the music. And poorly, at that.
+      ownedBy: 1
+    - dialogueLine: No, no! You have a real affinity for this.
+      ownedBy: 3
+    - dialogueLine: Ever since I arrived here I've been trying to harness even just
+        a tiny bit of the power permeating this place.
+      ownedBy: 3
+    - dialogueLine: It can feel like I'm the only feature of this place unaffected
+        by its song.
+      ownedBy: 3
+    - dialogueLine: If one like you were to utilize it to its full extent there's
+        no telling how high you might reach.
+      ownedBy: 3
+    - dialogueLine: Wow. Do you have any idea how I might pull that off?
+      ownedBy: 1
+    - dialogueLine: I only know of one way to tap into the songs true power.
+      ownedBy: 3
+    - dialogueLine: Pressing shift.
+      ownedBy: 3
+    shortDialogueLines:
+    - dialogueLine: Pressing shift seems like some good advice. Thank you, Thaddeus.
+      ownedBy: 1
+    - dialogueLine: It's me who should be thanking you. I wish you good luck on the
+        climb ahead, Octave.
+      ownedBy: 3
   - dialogueName: 
     doing: 0
     complete: 0
