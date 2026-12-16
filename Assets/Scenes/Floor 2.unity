@@ -7474,6 +7474,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: OneWayRhythmPlatform (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 4945631188783053205, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
+      propertyPath: m_Size.x
+      value: 6.729328
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945631188783053205, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945631188783053205, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.7333983
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 9111636798872432902, guid: 3fabb05ce82b34545a80609697709ec0, type: 3}
     m_RemovedGameObjects: []
@@ -9460,7 +9472,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.81
+      value: -1.82
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9800,7 +9812,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.81
+      value: -1.82
       objectReference: {fileID: 0}
     - target: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
       propertyPath: m_LocalPosition.z
