@@ -25,7 +25,17 @@ public class GameManager : MonoBehaviour
     {
         currentTrackBeatsUntilLoop = introTrackBeatsUntilLoop;
         beatLength = 60 / BPM;
-        //timer = data.timer;
+        /*timer = data.timer;
+        if (data.passedIntro)
+        {
+            playingMainTrack = true;
+            currentTrackBeatsUntilLoop = mainTrackBeatsUntilLoop;
+            mainTrack.time = timer;
+        }
+        else
+        {
+            introTrack.time = timer;
+        }*/
     }
 
     // Update is called once per frame
@@ -49,7 +59,7 @@ public class GameManager : MonoBehaviour
             {
                 currentTrackBeatsUntilLoop = mainTrackBeatsUntilLoop;
                 mainTrack.Play();
-                data.pastIntro = true;
+                data.passedIntro = true;
             }
             else if (!playingMainTrack && (introTrack.time > 3 || introTrack.time == 0))
             {
