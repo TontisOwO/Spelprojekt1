@@ -27,34 +27,37 @@ public class DialogueManager : MonoBehaviour
     {
         if (inDialogue)
         {
-            if (!dialogues[currentDialogue].complete)
+            if (stopDialogue == false)
             {
-                if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                if (!dialogues[currentDialogue].complete)
                 {
-                    textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                {
-                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    {
+                        textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
                 }
                 else
                 {
-                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                }
-            }
-            else
-            {
-                if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
-                {
-                    textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else
-                {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    {
+                        textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
                 }
             }
             if (dialogueSwitchInput.WasPressedThisFrame())
@@ -86,6 +89,7 @@ public class DialogueManager : MonoBehaviour
                 inDialogue = false;
                 Player.canMove = true;
                 Player.chargeJump.canMove = true;
+                stopDialogue = false;
             }
         }
     }

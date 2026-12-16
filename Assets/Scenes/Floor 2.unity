@@ -10113,15 +10113,11 @@ MonoBehaviour:
       ownedBy: 3
     - dialogueLine: '-Thaddeus joins the party- '
       ownedBy: 0
-    - dialogueLine: 
-      ownedBy: 0
     shortDialogueLines:
     - dialogueLine: Did you need anything?
       ownedBy: 3
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
-    - dialogueLine: 
-      ownedBy: 0
   - dialogueName: 
     doing: 0
     complete: 0
