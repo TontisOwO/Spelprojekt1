@@ -3,13 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-internal enum Ownership
-{
-    Scene,
-    Octave,
-    Unknown,
-    Thaddeus,
-}
+
 
 public class DialogueManager : MonoBehaviour
 {
@@ -85,6 +79,8 @@ public class DialogueManager : MonoBehaviour
             }
             if (stopDialogue && dialogueSwitchInput.WasReleasedThisFrame())
             {
+                currentSubDialogue = 0;
+
                 textBox.text = "";
 
                 inDialogue = false;
@@ -99,6 +95,7 @@ public class DialogueManager : MonoBehaviour
         Player.chargeJump.canMove = false;
         inDialogue = true;
         currentDialogue = dialogueNumber;
+        Debug.Log("chosen dialogue:" + dialogueNumber);
     }
 
     [Serializable] internal class Dialogue
@@ -114,5 +111,13 @@ public class DialogueManager : MonoBehaviour
     {
         public string dialogueLine;
         public Ownership ownedBy;
+    }
+
+    internal enum Ownership
+    {
+        Scene,
+        Octave,
+        Unknown,
+        Thaddeus,
     }
 }

@@ -3,7 +3,7 @@ using UnityEngine;
 public class DialogueValue : MonoBehaviour
 {
     [SerializeField] DialogueManager dialogueManager;
-    [SerializeField] int DialogueNumber;
+    [SerializeField] int dialogueNumber;
 
     private void Start()
     {
@@ -13,7 +13,7 @@ public class DialogueValue : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            dialogueManager.StartDialogue(DialogueNumber);
+            dialogueManager.StartDialogue(dialogueNumber);
         }
     }
 }
