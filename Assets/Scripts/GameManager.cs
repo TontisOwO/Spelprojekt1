@@ -25,7 +25,7 @@ public class GameManager : MonoBehaviour
     {
         currentTrackBeatsUntilLoop = introTrackBeatsUntilLoop;
         beatLength = 60 / BPM;
-        timer = data.timer;
+        //timer = data.timer;
     }
 
     // Update is called once per frame

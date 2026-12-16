@@ -6470,7 +6470,7 @@ MonoBehaviour:
   data: {fileID: 0}
   BPM: 95
   introTrackBeatsUntilLoop: 16
-  mainTrackBeatsUntilLoop: 96
+  mainTrackBeatsUntilLoop: 192
   beats: -2
   playing: 0
   singleBeat: {fileID: 638090456}
