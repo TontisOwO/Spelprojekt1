@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class DialogueValue : MonoBehaviour
 {
-    DialogueManager dialogueManager;
+    [SerializeField] DialogueManager dialogueManager;
     [SerializeField] int DialogueNumber;
 
     private void Start()
@@ -13,11 +13,7 @@ public class DialogueValue : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            MovementScript player = collision.GetComponent<MovementScript>();
-            player.canMove = false;
-            player.chargeJump.canMove = false;
-            dialogueManager.inDialogue = true;
-            dialogueManager.currentDialogue = DialogueNumber;
+            dialogueManager.StartDialogue(DialogueNumber);
         }
     }
 }
