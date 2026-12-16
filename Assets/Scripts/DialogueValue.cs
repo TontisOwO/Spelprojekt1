@@ -3,7 +3,7 @@ using UnityEngine;
 public class DialogueValue : MonoBehaviour
 {
     DialogueManager dialogueManager;
-    [SerializeField] int value;
+    [SerializeField] int DialogueNumber;
 
     private void Start()
     {
@@ -17,7 +17,7 @@ public class DialogueValue : MonoBehaviour
             player.canMove = false;
             player.chargeJump.canMove = false;
             dialogueManager.inDialogue = true;
-            dialogueManager.currentDialogue = value;
+            dialogueManager.currentDialogue = DialogueNumber;
         }
     }
 }

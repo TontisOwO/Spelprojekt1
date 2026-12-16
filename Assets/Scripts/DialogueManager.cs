@@ -71,7 +71,6 @@ public class DialogueManager : MonoBehaviour
                     if (currentSubDialogue >= dialogues[currentDialogue].dialogueLines.Length)
                     {
                         currentSubDialogue = 0;
-                        textBox.text = "";
                         dialogues[currentDialogue].complete = true;
                         
                         stopDialogue = true;
@@ -80,13 +79,14 @@ public class DialogueManager : MonoBehaviour
                 else if (currentSubDialogue >= dialogues[currentDialogue].shortDialogueLines.Length)
                 {
                     currentSubDialogue = 0;
-                    textBox.text = "";
 
                     stopDialogue = true;
                 }
             }
             if (stopDialogue && dialogueSwitchInput.WasReleasedThisFrame())
             {
+                textBox.text = "";
+
                 inDialogue = false;
                 Player.canMove = true;
                 Player.chargeJump.canMove = true;
