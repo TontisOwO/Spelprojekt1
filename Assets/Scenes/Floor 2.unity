@@ -2838,7 +2838,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  value: 0
+  dialogueManager: {fileID: 0}
+  dialogueNumber: 0
 --- !u!1001 &565869024
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10881,6 +10882,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: gameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 7748589396673310150, guid: 79cb9047fa5a790428796765ac7406b8, type: 3}
+      propertyPath: data
+      value: 
+      objectReference: {fileID: 11400000, guid: 1eba944e5494e8a46b5c61a1ee5f02f1, type: 2}
     - target: {fileID: 7748589396673310150, guid: 79cb9047fa5a790428796765ac7406b8, type: 3}
       propertyPath: mainTrack
       value: 

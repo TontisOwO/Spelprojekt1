@@ -3,13 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-internal enum Ownership
-{
-    Scene,
-    Octave,
-    Unknown,
-    Thaddeus,
-}
+
 
 public class DialogueManager : MonoBehaviour
 {
@@ -33,34 +27,37 @@ public class DialogueManager : MonoBehaviour
     {
         if (inDialogue)
         {
-            if (!dialogues[currentDialogue].complete)
+            if (stopDialogue == false)
             {
-                if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                if (!dialogues[currentDialogue].complete)
                 {
-                    textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                {
-                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    {
+                        textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                    }
                 }
                 else
                 {
-                    textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                }
-            }
-            else
-            {
-                if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
-                {
-                    textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                }
-                else
-                {
-                    textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    {
+                        textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
+                    else
+                    {
+                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                    }
                 }
             }
             if (dialogueSwitchInput.WasPressedThisFrame())
@@ -71,7 +68,6 @@ public class DialogueManager : MonoBehaviour
                     if (currentSubDialogue >= dialogues[currentDialogue].dialogueLines.Length)
                     {
                         currentSubDialogue = 0;
-                        textBox.text = "";
                         dialogues[currentDialogue].complete = true;
                         
                         stopDialogue = true;
@@ -80,18 +76,29 @@ public class DialogueManager : MonoBehaviour
                 else if (currentSubDialogue >= dialogues[currentDialogue].shortDialogueLines.Length)
                 {
                     currentSubDialogue = 0;
-                    textBox.text = "";
 
                     stopDialogue = true;
                 }
             }
             if (stopDialogue && dialogueSwitchInput.WasReleasedThisFrame())
             {
+                currentSubDialogue = 0;
+
+                textBox.text = "";
+
                 inDialogue = false;
                 Player.canMove = true;
                 Player.chargeJump.canMove = true;
+                stopDialogue = false;
             }
         }
+    }
+    public void StartDialogue(int dialogueNumber)
+    {
+        Player.canMove = false;
+        Player.chargeJump.canMove = false;
+        inDialogue = true;
+        currentDialogue = dialogueNumber;
     }
 
     [Serializable] internal class Dialogue
@@ -107,5 +114,13 @@ public class DialogueManager : MonoBehaviour
     {
         public string dialogueLine;
         public Ownership ownedBy;
+    }
+
+    internal enum Ownership
+    {
+        Scene,
+        Octave,
+        Unknown,
+        Thaddeus,
     }
 }
