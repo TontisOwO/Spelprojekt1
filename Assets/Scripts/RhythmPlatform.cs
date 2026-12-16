@@ -35,11 +35,25 @@ public class RhythmPlatform : MonoBehaviour
         if (startOff) { myCollider.enabled = false; }
         if (myCollider.enabled)
         {
-            spriteRenderer.color = Color.white;
+            if (PlatformOff != null && PlatformOn != null)
+            {
+                spriteRenderer.sprite = PlatformOn;
+            }
+            else
+            {
+                spriteRenderer.color = Color.white;
+            }
         }
         else
         {
-            spriteRenderer.color = halfTransparent;
+            if (PlatformOff != null && PlatformOn != null)
+            {
+                spriteRenderer.sprite = PlatformOff;
+            }
+            else
+            {
+                spriteRenderer.color = halfTransparent;
+            }
         }
         BPM = gameManager.BPM;
         realFrequency = 60 * Beat / BPM;
