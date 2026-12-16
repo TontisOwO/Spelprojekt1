@@ -10148,7 +10148,7 @@ MonoBehaviour:
     - dialogueLine: Pressing shift.
       ownedBy: 3
     shortDialogueLines:
-    - dialogueLine: Pressing shift seems like some good advice. Thank you, Thaddeus.
+    - dialogueLine: Pressing shift seems like some good advice. Thank you, friend.
       ownedBy: 1
     - dialogueLine: It's me who should be thanking you. I wish you good luck on the
         climb ahead, Octave.
