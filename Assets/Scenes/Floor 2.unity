@@ -3683,7 +3683,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1
+      value: -2.27
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4893,7 +4893,6 @@ GameObject:
   m_Component:
   - component: {fileID: 927435773}
   - component: {fileID: 927435772}
-  - component: {fileID: 927435774}
   m_Layer: 0
   m_Name: Thaddeus
   m_TagString: Untagged
@@ -4976,19 +4975,6 @@ Transform:
   - {fileID: 560304379}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &927435774
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927435771}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  value: 0
 --- !u!1 &934555024
 GameObject:
   m_ObjectHideFlags: 0
@@ -10131,10 +10117,35 @@ MonoBehaviour:
       ownedBy: 3
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
-  - dialogueName: 
+  - dialogueName: The Tower's Power
     doing: 0
     complete: 0
-    dialogueLines: []
+    dialogueLines:
+    - dialogueLine: Thanks for the help.
+      ownedBy: 3
+    - dialogueLine: I don't think I would've made it this high if I hadn't seen how
+        you did the climb.
+      ownedBy: 3
+    - dialogueLine: Really? I didn't feel too impressed by what I did. I just followed
+        the music. And poorly, at that.
+      ownedBy: 1
+    - dialogueLine: No, no! You have a real affinity for this.
+      ownedBy: 3
+    - dialogueLine: Ever since I arrived here I've been trying to harness even just
+        a tiny bit of the power permeating this place.
+      ownedBy: 3
+    - dialogueLine: Feels like I'm the only feature of this place unaffected by its
+        song.
+      ownedBy: 3
+    - dialogueLine: If one like you were to utilize it to its full extent there's
+        no telling how high you might reach.
+      ownedBy: 3
+    - dialogueLine: Wow. Do you have any idea how I might pull that off?
+      ownedBy: 1
+    - dialogueLine: I only know of one way to tap into the songs true power.
+      ownedBy: 3
+    - dialogueLine: Pressing shift.
+      ownedBy: 3
     shortDialogueLines: []
   - dialogueName: 
     doing: 0
