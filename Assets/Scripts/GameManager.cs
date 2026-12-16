@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
+    [SerializeField] Data data;
+
     public float BPM;
     [SerializeField] private int introTrackBeatsUntilLoop;
     [SerializeField] private int mainTrackBeatsUntilLoop;
@@ -23,6 +25,7 @@ public class GameManager : MonoBehaviour
     {
         currentTrackBeatsUntilLoop = introTrackBeatsUntilLoop;
         beatLength = 60 / BPM;
+        timer = data.timer;
     }
 
     // Update is called once per frame
@@ -56,5 +59,6 @@ public class GameManager : MonoBehaviour
             playing = true;
         }
         timer += Time.deltaTime;
+        data.timer += Time.deltaTime;
     }
 }
