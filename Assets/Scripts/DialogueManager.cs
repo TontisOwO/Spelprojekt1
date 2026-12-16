@@ -25,7 +25,7 @@ public class DialogueManager : MonoBehaviour
     void Start()
     {
         Player = FindFirstObjectByType<MovementScript>();
-        dialogueSwitchInput = InputSystem.actions.FindAction("Next");
+        dialogueSwitchInput = InputSystem.actions.FindAction("Jump");
     }
 
     void Update()
