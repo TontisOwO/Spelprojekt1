@@ -34,13 +34,13 @@ public class ChargeJump : MonoBehaviour
         BeatLength = 60 / gameManager.BPM;
 
         moveAction = InputSystem.actions.FindAction("Move");
-        if (SceneManager.GetActiveScene().name != "Floor 1")
+        if (SceneManager.GetActiveScene().name == "Floor 1" || SceneManager.GetActiveScene().name == "Floor1_deco")
         {
-            chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
+            chargeJumpAction = InputSystem.actions.FindAction("Dev");
         }
         else
         {
-            chargeJumpAction = InputSystem.actions.FindAction("Dev");
+            chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
         }
     }
 

@@ -5201,7 +5201,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.16007078, y: 0.17354503}
+  m_Offset: {x: -0.16007078, y: 0.5192098}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -5211,7 +5211,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.9398584, y: 1.91291}
+  m_Size: {x: 1.9398584, y: 1.2215804}
   m_EdgeRadius: 0
 --- !u!212 &332882815
 SpriteRenderer:
@@ -9526,7 +9526,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 6
+  m_SortingOrder: 11
   m_TargetDisplay: 0
 --- !u!224 &625889681
 RectTransform:
@@ -18693,7 +18693,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.16007078, y: 0.17354503}
+  m_Offset: {x: -0.16007078, y: 0.54894173}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -18703,7 +18703,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.9398584, y: 1.91291}
+  m_Size: {x: 1.9398584, y: 1.1621165}
   m_EdgeRadius: 0
 --- !u!1 &1244998642
 GameObject:
