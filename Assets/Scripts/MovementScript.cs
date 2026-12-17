@@ -102,9 +102,10 @@ public class MovementScript : MonoBehaviour
 
     void Update()
     {
-        if (!onGround && myRigidbody.IsTouching(contactFilters[1]))
+        if (!onGround && myRigidbody.IsTouching(contactFilters[1]) && myRigidbody.linearVelocityY <= 0)
         {
-            if (!((moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX < 0) || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX > 0)))
+            if (!( (moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX < 0) 
+                || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX > 0)))
             {
                 myRigidbody.linearVelocityX = 0;
             }
@@ -221,7 +222,7 @@ public class MovementScript : MonoBehaviour
 
         grounded = myRigidbody.IsTouching(contactFilters[1]);
 
-        if (grounded)
+        if (grounded && myRigidbody.linearVelocityY <= 0)
         {
             doingChargeJump = false;
         }
@@ -366,7 +367,7 @@ public class MovementScript : MonoBehaviour
         {
             //chargeJump.eyes.transform.position = transform.position;
         }
-        if ((onGround && moveAction.ReadValue<Vector2>().x == 0) || (moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX > 0 && onGround) || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX < 0 && onGround))
+        if ((grounded && moveAction.ReadValue<Vector2>().x == 0) || (moveAction.ReadValue<Vector2>().x < 0 && myRigidbody.linearVelocityX > 0 && onGround) || (moveAction.ReadValue<Vector2>().x > 0 && myRigidbody.linearVelocityX < 0 && onGround))
         {
             if (myRigidbody.linearVelocityX > 0 + movementDeceleration * Time.deltaTime)
             {
@@ -380,7 +381,7 @@ public class MovementScript : MonoBehaviour
             {
                 myRigidbody.linearVelocityX = 0;
             }
-            if (moveAction.ReadValue<Vector2>().x == 0 && myRigidbody.linearVelocityY > 0 && !doingChargeJump)
+            if (moveAction.ReadValue<Vector2>().x == 0 && myRigidbody.linearVelocityY > 0 && !doingChargeJump && !jumping)
             {
                 myRigidbody.linearVelocityY = 0;
             }
@@ -395,6 +396,7 @@ public class MovementScript : MonoBehaviour
             jumping = true;
             onGround = false;
             stopJump = false;
+            grounded = false;
             audioSource.PlayOneShot(jumpSounds[jumpSound]);
             CycleJumpSound();
         }

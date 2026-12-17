@@ -41,7 +41,7 @@ public class SceneManaging : MonoBehaviour
         }
         if (switching && coverPosition.y != coverStartPosition.y)
         {
-            coverPosition = Vector2.Lerp(coverStartPosition, coverPosition, Mathf.Pow(0.5f, coverMoveSpeed * Time.deltaTime));
+            coverPosition.y = Mathf.InverseLerp(coverPosition.y, coverStartPosition.y, Mathf.Pow(0.5f, coverMoveSpeed * Time.deltaTime));
             coverPosition.y += fixedCoverMoveSpeed * Time.deltaTime;
             if (coverPosition.y > coverStartPosition.y)
             {
