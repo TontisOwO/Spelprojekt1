@@ -40,6 +40,12 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 613881811
+    locked: 0
+  - name: Tower Background
+    uniqueID: 4047663815
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
