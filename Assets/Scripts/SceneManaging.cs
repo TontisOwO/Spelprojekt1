@@ -3,13 +3,14 @@ using UnityEngine.SceneManagement;
 
 public class SceneManaging : MonoBehaviour
 {
-    [SerializeField]GameObject Cover;
+    [SerializeField] GameObject Cover;
     [SerializeField] float coverMoveSpeed, fixedCoverMoveSpeed;
     [SerializeField] Vector2 coverStartPosition, coverEndPosition, coverClosePosition;
     Vector3 coverPosition;
     [SerializeField] bool spawn;
     [SerializeField] bool switching;
     string nextScene;
+    [SerializeField] int framesToWaitFor;
 
     private void Start()
     {
@@ -26,6 +27,11 @@ public class SceneManaging : MonoBehaviour
     }
     private void Update()
     {
+        if (framesToWaitFor > 0)
+        {
+            framesToWaitFor--;
+            return;
+        }
         if (spawn && coverPosition.y != coverEndPosition.y)
         {
             coverPosition = Vector2.Lerp(coverEndPosition, coverPosition, Mathf.Pow(0.5f, coverMoveSpeed * Time.deltaTime));
@@ -41,8 +47,9 @@ public class SceneManaging : MonoBehaviour
         }
         if (switching && coverPosition.y != coverStartPosition.y)
         {
-            coverPosition.y = Mathf.InverseLerp(coverPosition.y, coverStartPosition.y, Mathf.Pow(0.5f, coverMoveSpeed * Time.deltaTime));
+            
             coverPosition.y += fixedCoverMoveSpeed * Time.deltaTime;
+            fixedCoverMoveSpeed += Time.deltaTime * fixedCoverMoveSpeed * coverMoveSpeed * 2;
             if (coverPosition.y > coverStartPosition.y)
             {
                 coverPosition = coverStartPosition;
