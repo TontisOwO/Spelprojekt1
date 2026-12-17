@@ -57,6 +57,7 @@ public class ChargeJump : MonoBehaviour
                 {
                     movementScript.doingChargeJump = true;
                     movementScript.dontDoCollision = true;
+                    movementScript.grounded = false;
                     release = true;
                     myRigidbody.linearVelocityY = chargeJumpForce;
                     myRigidbody.linearVelocityX = chargeJumpForce * facing;
