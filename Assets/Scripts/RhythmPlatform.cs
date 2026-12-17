@@ -24,7 +24,7 @@ public class RhythmPlatform : MonoBehaviour
     private void Awake()
     {
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-        halfTransparent = new Color(1, 1, 1, 0.1f);
+        halfTransparent = new Color(1, 1, 1, 0.5f);
     }
 
     void Start()
