@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
@@ -33,7 +34,14 @@ public class ChargeJump : MonoBehaviour
         BeatLength = 60 / gameManager.BPM;
 
         moveAction = InputSystem.actions.FindAction("Move");
-        chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
+        if (SceneManager.GetActiveScene().name != "Floor 1")
+        {
+            chargeJumpAction = InputSystem.actions.FindAction("ChargeJump");
+        }
+        else
+        {
+            chargeJumpAction = InputSystem.actions.FindAction("Dev");
+        }
     }
 
     // Update is called once per frame

@@ -63,6 +63,7 @@ public class MovementScript : MonoBehaviour
     float lookUpTimer, lookDownTimer;
     public Vector2 CameraPoint;
     [SerializeField] float lookAlteration;
+    InputAction lookAction;
 
     [Header("Animation")]
 
@@ -96,6 +97,7 @@ public class MovementScript : MonoBehaviour
         //
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
+        lookAction = InputSystem.actions.FindAction("Look");
     }
 
     void Update()
@@ -290,7 +292,7 @@ public class MovementScript : MonoBehaviour
         }
         if (!chargeJumpIsPressed && grounded /*&& moveAction.ReadValue<Vector2>().x == 0*/)
         {
-            if (moveAction.ReadValue<Vector2>().y < 0)
+            if (lookAction.ReadValue<float>() < 0)
             {
                 lookDownTimer += Time.deltaTime;
             }
@@ -298,7 +300,7 @@ public class MovementScript : MonoBehaviour
             {
                 lookDownTimer = 0;
             }
-            if (moveAction.ReadValue<Vector2>().y > 0)
+            if (lookAction.ReadValue<float>() > 0)
             {
                 lookUpTimer += Time.deltaTime;
             }
