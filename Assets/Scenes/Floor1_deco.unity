@@ -28685,29 +28685,39 @@ MonoBehaviour:
       ownedBy: 1
     - dialogueLine: "I can\u2019t, no. I\u2019m sorry."
       ownedBy: 2
+    - dialogueLine: ...
+      ownedBy: 1
     - dialogueLine: "It\u2019s maddening."
       ownedBy: 1
     - dialogueLine: ' I know.'
       ownedBy: 2
     - dialogueLine: You do?
       ownedBy: 1
-    - dialogueLine: "I\u2019ve seen people come to this tower screaming, banging
-        their head against the wall and climbing up this tower without any care for
-        their safety. By all accounts, you\u2019re taking it quite well."
+    - dialogueLine: "I\u2019ve seen people come to this tower screaming- "
+      ownedBy: 2
+    - dialogueLine: 'banging their head against the wall and climbing up without
+        any care for their safety. '
+      ownedBy: 2
+    - dialogueLine: "By all accounts, you\u2019re taking it quite well."
       ownedBy: 2
     - dialogueLine: "Your hammering\u2026it\u2019s awfully off beat."
       ownedBy: 1
     - dialogueLine: "I know. I try to hammer along to what little rhythm I can feel
-        through the stone, but\u2026my ancestors built this place, you know?    "
+        through the stone, but\u2026 "
+      ownedBy: 2
+    - dialogueLine: My ancestors built this place, you know?
       ownedBy: 2
     - dialogueLine: Really?
       ownedBy: 1
     - dialogueLine: "Yeah, it\u2019s been passed down to the eldest child to maintain
         this place for several generations."
       ownedBy: 2
-    - dialogueLine: "Know what, I\u2019ve always wanted to climb up the tower. I\u2019ve
-        tried before, but I\u2019ve never gone much higher than what we can see from
-        down here. Maybe with you I could make it. What do you say, may I tag along."
+    - dialogueLine: "Know what, I\u2019ve always wanted to climb up the tower."
+      ownedBy: 2
+    - dialogueLine: "I\u2019ve tried before, but I\u2019ve never gone much higher
+        than what we can see from down here."
+      ownedBy: 2
+    - dialogueLine: Maybe with you I could make it. What do you say, may I tag along.
       ownedBy: 2
     - dialogueLine: "I\u2019d appreciate the company. Yes, of course you may. I\u2019m
         Octave."
