@@ -649,6 +649,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a985e4b6d0fd4f54c9f5ba5e05ae23f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovmentScript
+--- !u!82 &136596315 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 27819235935118656, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
+  m_PrefabInstance: {fileID: 735691071}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &138651224 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5859681797789812809, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
@@ -3966,6 +3971,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2001863507465538594, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
+      propertyPath: audioSource
+      value: 
+      objectReference: {fileID: 136596315}
+    - target: {fileID: 2683448111766470903, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
+      propertyPath: m_Volume
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.3
