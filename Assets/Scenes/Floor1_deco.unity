@@ -29763,92 +29763,130 @@ MonoBehaviour:
     dialogueLines:
     - dialogueLine: "Excuse me\u2026"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Oh, hello.
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "You\u2026one of them?"
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: One of who?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: The chosen.
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Can you hear the music too? Please tell me I\u2019m not alone
         in this-"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I can\u2019t, no. I\u2019m sorry."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: ...
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "It\u2019s maddening."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: ' I know.'
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: You do?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019ve seen people come to this tower screaming- "
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: 'banging their head against the wall and climbing up without
         any care for their safety. '
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "By all accounts, you\u2019re taking it quite well."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Your hammering\u2026it\u2019s awfully off beat."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I know. I try to hammer along to what little rhythm I can feel
         through the stone, but\u2026 "
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: My ancestors built this place, you know?
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Really?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Yeah, it\u2019s been passed down to the eldest child to maintain
         this place for several generations."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Know what, I\u2019ve always wanted to climb up the tower."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019ve tried before, but I\u2019ve never gone much higher
         than what we can see from down here."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Maybe with you I could make it. What do you say, may I tag along.
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019d appreciate the company. Yes, of course you may. I\u2019m
         Octave."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019m Thaddeus. But you can call me friend."
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: '-Thaddeus joins the party- '
       ownedBy: 0
+      colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: Did you need anything?
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
   - dialogueName: Stair dialogue
     doing: 0
     complete: 0
     dialogueLines:
     - dialogueLine: Good to see that you've made it.
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: It's good to see as well, Octave
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: I gotta ask...
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Why haven\u2019t you gotten up the tower before?"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: I...um.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "\u201Cum\u201D what?"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019m afraid of heights. Climbing alone just makes it worse."
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Me falling doesn\u2019t help, does it."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: It does not, no. I get a small heart attack each time.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Anyway, don\u2019t you worry about me, you got this!"
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: 
       ownedBy: 0
+      colorAsHexCodeOrPrimaryColor: 
   - dialogueName: 
     doing: 0
     complete: 0
@@ -33539,7 +33577,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &2023363382
 SpriteRenderer:
   serializedVersion: 2
