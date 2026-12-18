@@ -40,7 +40,7 @@ public class DialogueManager : MonoBehaviour
                             textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
                             break;
                         default:
-                            textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                            textBox.text = $"<color={dialogues[currentDialogue].dialogueLines[currentSubDialogue].colorAsHexCodeOrPrimaryColor}>{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}</color>: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
                             break;
 
                     }
@@ -56,7 +56,7 @@ public class DialogueManager : MonoBehaviour
                             textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
                             break;
                         default:
-                            textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                            textBox.text = $"<color={dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].colorAsHexCodeOrPrimaryColor}>{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}</color>: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
                             break;
                     }
                 }
@@ -100,7 +100,10 @@ public class DialogueManager : MonoBehaviour
         Player.chargeJump.canMove = false;
         inDialogue = true;
         currentDialogue = dialogueNumber;
-        textBox.transform.localPosition = diaolguePosition;
+        if (diaolguePosition != Vector2.zero)
+        {
+            textBox.transform.localPosition = diaolguePosition;
+        }
     }
 
     [Serializable] internal class Dialogue
@@ -116,6 +119,7 @@ public class DialogueManager : MonoBehaviour
     {
         public string dialogueLine;
         public Ownership ownedBy;
+        public string colorAsHexCodeOrPrimaryColor;
     }
 
     internal enum Ownership
