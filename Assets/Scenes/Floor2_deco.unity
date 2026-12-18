@@ -13896,45 +13896,45 @@ MonoBehaviour:
     dialogueLines:
     - dialogueLine: Thank you.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: " I wouldn\u2019t have made it up here without your help."
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: Really?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "Yeah! You\u2019re good at this, stop cutting yourself short."
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: Ever since I first got here, I've been trying to harness whatever
         power that imbues these tower walls.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: It feels like I'm the only feature in this place unaffected by
         it.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: If someone like you were to utilize it there's no telling how
         high you might reach.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: Do you have any idea how I might pull that off?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "From what I\u2019ve read\u2026"
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: 'Try pressing [Shift]'
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     shortDialogueLines:
     - dialogueLine: Pressing [Shift] seems like some good advice. Thank you, friend.
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: It's me who should be thanking you. I wish you good luck on the
         climb ahead, Octave.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
   - dialogueName: 
     doing: 0
     complete: 0

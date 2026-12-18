@@ -29750,7 +29750,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1861721419}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3798e4b80671bcd4c9e13d9dbed51a46, type: 3}
   m_Name: 
@@ -29763,7 +29763,7 @@ MonoBehaviour:
     dialogueLines:
     - dialogueLine: "Excuse me\u2026"
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: Oh, hello.
       ownedBy: 2
       colorAsHexCodeOrPrimaryColor: 
@@ -29772,29 +29772,29 @@ MonoBehaviour:
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: One of who?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: The chosen.
       ownedBy: 2
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Can you hear the music too? Please tell me I\u2019m not alone
         in this-"
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "I can\u2019t, no. I\u2019m sorry."
       ownedBy: 2
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: ...
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "It\u2019s maddening."
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: ' I know.'
       ownedBy: 2
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: You do?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "I\u2019ve seen people come to this tower screaming- "
       ownedBy: 2
       colorAsHexCodeOrPrimaryColor: 
@@ -29807,7 +29807,7 @@ MonoBehaviour:
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Your hammering\u2026it\u2019s awfully off beat."
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "I know. I try to hammer along to what little rhythm I can feel
         through the stone, but\u2026 "
       ownedBy: 2
@@ -29817,7 +29817,7 @@ MonoBehaviour:
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Really?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "Yeah, it\u2019s been passed down to the eldest child to maintain
         this place for several generations."
       ownedBy: 2
@@ -29835,70 +29835,70 @@ MonoBehaviour:
     - dialogueLine: "I\u2019d appreciate the company. Yes, of course you may. I\u2019m
         Octave."
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "I\u2019m Thaddeus. But you can call me friend."
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: '-Thaddeus joins the party- '
       ownedBy: 0
       colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: Did you need anything?
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
   - dialogueName: Stair dialogue
     doing: 0
     complete: 0
     dialogueLines:
     - dialogueLine: Good to see that you've made it.
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: It's good to see as well, Octave.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: I gotta ask...
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: Why aren't you able to get up the tower?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: You're clearly a strong climber.
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: I...um.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: "\u201Cum\u201D what?"
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: "I\u2019m afraid of heights. Climbing alone just makes it worse."
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: "Me falling doesn\u2019t help, does it."
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: It does not, no. I get a small heart attack each time.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: "Anyway, don\u2019t you worry about me, you got this!"
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     shortDialogueLines:
     - dialogueLine: "Damn, that jumps high up\u2026"
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: What was that?
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
     - dialogueLine: Oh, uh...nothing.
       ownedBy: 3
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: orange
     - dialogueLine: Right...
       ownedBy: 1
-      colorAsHexCodeOrPrimaryColor: 
+      colorAsHexCodeOrPrimaryColor: '#alr'
   - dialogueName: 
     doing: 0
     complete: 0
@@ -34713,7 +34713,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fb03d60b1827874695c22207acbb6c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTrigger
-  sceneName: Floor 2
+  sceneName: Floor2_deco
 --- !u!4 &2067586747 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1480948882288888415, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
@@ -36788,11 +36788,11 @@ PrefabInstance:
       objectReference: {fileID: 1945268973}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.5
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 167.85
+      value: 0.38
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
