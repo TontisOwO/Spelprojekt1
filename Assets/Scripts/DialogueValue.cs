@@ -4,6 +4,7 @@ public class DialogueValue : MonoBehaviour
 {
     [SerializeField] DialogueManager dialogueManager;
     [SerializeField] int dialogueNumber;
+    [SerializeField] Vector2 dialoguePosition;
 
     private void Start()
     {
@@ -13,7 +14,7 @@ public class DialogueValue : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            dialogueManager.StartDialogue(dialogueNumber);
+            dialogueManager.StartDialogue(dialogueNumber, dialoguePosition);
         }
     }
 }
