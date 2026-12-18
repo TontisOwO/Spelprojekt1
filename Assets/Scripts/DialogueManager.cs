@@ -31,32 +31,33 @@ public class DialogueManager : MonoBehaviour
             {
                 if (!dialogues[currentDialogue].complete)
                 {
-                    if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    switch (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy)
                     {
-                        textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                    }
-                    else if (dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                    {
-                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
-                    }
-                    else
-                    {
-                        textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                        case Ownership.Unknown:
+                            textBox.text = $"???: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
+                        case Ownership.Scene:
+                            textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
+                        default:
+                            textBox.text = $"{dialogues[currentDialogue].dialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].dialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
+
                     }
                 }
                 else
                 {
-                    if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Unknown)
+                    switch (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy)
                     {
-                        textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                    }
-                    else if (dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy == Ownership.Scene)
-                    {
-                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
-                    }
-                    else
-                    {
-                        textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                        case Ownership.Unknown:
+                            textBox.text = $"???: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
+                        case Ownership.Scene:
+                            textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
+                        default:
+                            textBox.text = $"{dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].ownedBy}: {dialogues[currentDialogue].shortDialogueLines[currentSubDialogue].dialogueLine}";
+                            break;
                     }
                 }
             }
@@ -99,7 +100,7 @@ public class DialogueManager : MonoBehaviour
         Player.chargeJump.canMove = false;
         inDialogue = true;
         currentDialogue = dialogueNumber;
-        textBox.transform.position = diaolguePosition;
+        textBox.transform.localPosition = diaolguePosition;
     }
 
     [Serializable] internal class Dialogue
