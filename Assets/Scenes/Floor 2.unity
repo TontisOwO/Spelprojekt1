@@ -3183,8 +3183,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 1997736842}
+  dialogueManager: {fileID: 0}
   dialogueNumber: 1
+  dialoguePosition: {x: 0, y: 0}
 --- !u!1 &570227196
 GameObject:
   m_ObjectHideFlags: 0
@@ -5455,8 +5456,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 1314605913}
+  dialogueManager: {fileID: 0}
   dialogueNumber: 3
+  dialoguePosition: {x: 0, y: 0}
 --- !u!1 &883524566
 GameObject:
   m_ObjectHideFlags: 0
@@ -8749,159 +8751,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!1 &1314605912
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1314605914}
-  - component: {fileID: 1314605913}
-  m_Layer: 0
-  m_Name: DialogueManager (1)
-  m_TagString: DialogueManager
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1314605913
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1314605912}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3798e4b80671bcd4c9e13d9dbed51a46, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
-  inDialogue: 0
-  dialogues:
-  - dialogueName: Meeting Thaddues
-    doing: 0
-    complete: 0
-    dialogueLines:
-    - dialogueLine: "Excuse me\u2026"
-      ownedBy: 1
-    - dialogueLine: Oh, hello.
-      ownedBy: 2
-    - dialogueLine: "You\u2026one of them?"
-      ownedBy: 2
-    - dialogueLine: One of who?
-      ownedBy: 1
-    - dialogueLine: The chosen.
-      ownedBy: 2
-    - dialogueLine: "Can you hear the music too? Please tell me I\u2019m not alone
-        in this-"
-      ownedBy: 1
-    - dialogueLine: "I can\u2019t, no. I\u2019m sorry."
-      ownedBy: 2
-    - dialogueLine: "It\u2019s maddening."
-      ownedBy: 1
-    - dialogueLine: ' I know.'
-      ownedBy: 2
-    - dialogueLine: You do?
-      ownedBy: 1
-    - dialogueLine: "I\u2019ve seen people come to this tower screaming, banging
-        their head against the wall and climbing up this tower without any care for
-        their safety. By all accounts, you\u2019re taking it quite well."
-      ownedBy: 2
-    - dialogueLine: "Your hammering\u2026it\u2019s awfully off beat."
-      ownedBy: 1
-    - dialogueLine: "I know. I try to hammer along to what little rhythm I can feel
-        through the stone, but\u2026my ancestors built this place, you know?    "
-      ownedBy: 2
-    - dialogueLine: Really?
-      ownedBy: 1
-    - dialogueLine: "Yeah, it\u2019s been passed down to the eldest child to maintain
-        this place for several generations."
-      ownedBy: 2
-    - dialogueLine: "Know what, I\u2019ve always wanted to climb up the tower. I\u2019ve
-        tried before, but I\u2019ve never gone much higher than what we can see from
-        down here. Maybe with you I could make it. What do you say, may I tag along."
-      ownedBy: 2
-    - dialogueLine: "I\u2019d appreciate the company. Yes, of course you may. I\u2019m
-        Octave."
-      ownedBy: 1
-    - dialogueLine: "I\u2019m Thaddeus. But you can call me friend."
-      ownedBy: 3
-    - dialogueLine: '-Thaddeus joins the party- '
-      ownedBy: 0
-    shortDialogueLines:
-    - dialogueLine: Did you need anything?
-      ownedBy: 3
-    - dialogueLine: No, I'm good. Just wanted some rest.
-      ownedBy: 1
-  - dialogueName: The Tower's Power
-    doing: 0
-    complete: 0
-    dialogueLines:
-    - dialogueLine: Thanks for the help.
-      ownedBy: 3
-    - dialogueLine: I doubt I would've made it this high if I hadn't seen how you
-        did the climb.
-      ownedBy: 3
-    - dialogueLine: Really? I wasn't feeling too impressed with myself. I just followed
-        the music. And poorly, at that.
-      ownedBy: 1
-    - dialogueLine: No, no! You have a real affinity for this.
-      ownedBy: 3
-    - dialogueLine: Ever since I arrived here I've been trying to harness even just
-        a tiny bit of the power permeating this place.
-      ownedBy: 3
-    - dialogueLine: It can feel like I'm the only feature of this place unaffected
-        by its song.
-      ownedBy: 3
-    - dialogueLine: If one like you were to utilize it to its full extent there's
-        no telling how high you might reach.
-      ownedBy: 3
-    - dialogueLine: Wow. Do you have any idea how I might pull that off?
-      ownedBy: 1
-    - dialogueLine: I only know of one way to tap into the songs true power.
-      ownedBy: 3
-    - dialogueLine: Pressing shift.
-      ownedBy: 3
-    shortDialogueLines:
-    - dialogueLine: Pressing shift seems like some good advice. Thank you, friend.
-      ownedBy: 1
-    - dialogueLine: It's me who should be thanking you. I wish you good luck on the
-        climb ahead, Octave.
-      ownedBy: 3
-  - dialogueName: 
-    doing: 0
-    complete: 0
-    dialogueLines: []
-    shortDialogueLines: []
-  - dialogueName: You win!
-    doing: 0
-    complete: 0
-    dialogueLines:
-    - dialogueLine: You win! End of demo :)
-      ownedBy: 3
-    shortDialogueLines:
-    - dialogueLine: You win! End of demo :)
-      ownedBy: 3
-  textBox: {fileID: 726560367}
-  currentDialogue: 0
-  currentSubDialogue: 0
---- !u!4 &1314605914
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1314605912}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1322713590 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5859681797789812809, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
@@ -14159,5 +14008,4 @@ SceneRoots:
   - {fileID: 1410896020}
   - {fileID: 661796017}
   - {fileID: 1997736843}
-  - {fileID: 1314605914}
   - {fileID: 404567239}
