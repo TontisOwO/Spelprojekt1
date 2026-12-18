@@ -3312,7 +3312,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6252972585768923024, guid: 595dc42619c19294aa522b7194cec955, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4424,11 +4424,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.93
+      value: -2.3
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 96.13
+      value: 9.4
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8740,7 +8740,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8957378927520048741, guid: 0116b8a4ce5b90a43ad2651a061e8cd5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9091,7 +9091,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8957378927520048741, guid: 0116b8a4ce5b90a43ad2651a061e8cd5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9103,6 +9103,97 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1316069209
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1316069211}
+  - component: {fileID: 1316069210}
+  m_Layer: 0
+  m_Name: Stone_Wall_0 (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1316069210
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1316069209}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -1967487341497591947, guid: 5dc3b0567a0ea2a4d8fde6d8bb0d7a3a, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 2
+  m_Size: {x: 9, y: 9}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &1316069211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1316069209}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 9.1, y: -1.82, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1322713590 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5859681797789812809, guid: b5abd7f72b71ddc41b79bfeb73a92f8c, type: 3}
@@ -11687,6 +11778,97 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 21141423b75f6184aa3ecb013f0a2422, type: 3}
+--- !u!1 &1768456958
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1768456960}
+  - component: {fileID: 1768456959}
+  m_Layer: 0
+  m_Name: Stone_Wall_0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &1768456959
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1768456958}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -1967487341497591947, guid: 5dc3b0567a0ea2a4d8fde6d8bb0d7a3a, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 2
+  m_Size: {x: 15, y: 9}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &1768456960
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1768456958}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.46, y: -1.82, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1776275539
 GameObject:
   m_ObjectHideFlags: 0
@@ -13333,90 +13515,124 @@ MonoBehaviour:
     dialogueLines:
     - dialogueLine: "Excuse me\u2026"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Oh, hello.
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Are you\u2026one of them?"
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: One of who?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: The chosen.
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Can you hear the music too? Please tell me I\u2019m not alone
         in this-"
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I can\u2019t, no. I\u2019m sorry."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: ...
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "It\u2019s maddening."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: ' I know.'
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: You do?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019ve seen people come to this tower screaming, banging
         their head against the wall and climbing up this tower without any care for
         their safety. "
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Your hammering\u2026it\u2019s awfully off beat."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Really?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Know what, I\u2019ve always wanted to climb up the tower. I\u2019ve
         tried before, but I\u2019ve never gone much higher than what we can see from
         down here. Maybe with you I could make it. What do you say, may I tag along."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Yeah, it\u2019s been passed down to the eldest child to maintain
         this place for several generations."
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I know. I try to hammer along to what little rhythm I can feel
         through the stone, but\u2026my ancestors built this place, you know?    "
       ownedBy: 2
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019d appreciate the company. Yes, of course you may. I\u2019m
         Octave."
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "I\u2019m Thaddeus. But you can call me friend."
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: '-Thaddeus joins the party- '
       ownedBy: 0
+      colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: Did you need anything?
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: No, I'm good. Just wanted some rest.
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
   - dialogueName: The Tower's Power
     doing: 0
     complete: 0
     dialogueLines:
     - dialogueLine: Thank you.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: " I wouldn\u2019t have made it up here without your help."
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Really?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "Yeah! You\u2019re good at this, stop cutting yourself short."
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Ever since I first got here, I've been trying to harness whatever
         power that imbues these tower walls.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: It feels like I'm the only feature in this place unaffected by
         it.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: If someone like you were to utilize it there's no telling how
         high you might reach.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: Do you have any idea how I might pull that off?
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: "From what I\u2019ve read\u2026"
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: 'Try pressing [Shift]'
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: Pressing [Shift] seems like some good advice. Thank you, friend.
       ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: It's me who should be thanking you. I wish you good luck on the
         climb ahead, Octave.
       ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
   - dialogueName: 
     doing: 0
     complete: 0
@@ -13428,9 +13644,11 @@ MonoBehaviour:
     dialogueLines:
     - dialogueLine: You win! End of demo :)
       ownedBy: 0
+      colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
     - dialogueLine: You win! End of demo :)
       ownedBy: 0
+      colorAsHexCodeOrPrimaryColor: 
   textBox: {fileID: 1133802204}
   currentDialogue: 0
   currentSubDialogue: 0
@@ -15039,3 +15257,5 @@ SceneRoots:
   - {fileID: 996390726}
   - {fileID: 1326650580}
   - {fileID: 1687847572}
+  - {fileID: 1768456960}
+  - {fileID: 1316069211}
