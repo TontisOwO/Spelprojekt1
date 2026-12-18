@@ -19549,7 +19549,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1241037106}
   - component: {fileID: 1241037105}
-  - component: {fileID: 1241037104}
   m_Layer: 0
   m_Name: Thaddeus
   m_TagString: Untagged
@@ -19557,20 +19556,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1241037104
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1241037103}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 0}
-  dialogueNumber: 0
 --- !u!212 &1241037105
 SpriteRenderer:
   serializedVersion: 2
@@ -20499,7 +20484,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
   dialogueManager: {fileID: 0}
-  dialogueNumber: 0
+  dialogueNumber: 1
+  dialoguePosition: {x: 0, y: 0}
 --- !u!1 &1298265371
 GameObject:
   m_ObjectHideFlags: 0
@@ -27396,7 +27382,7 @@ Transform:
   m_GameObject: {fileID: 1748632982}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 165, z: 0}
+  m_LocalPosition: {x: 0, y: 163, z: 0}
   m_LocalScale: {x: 26, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29446,8 +29432,14 @@ MonoBehaviour:
   - dialogueName: Stair dialogue
     doing: 0
     complete: 0
-    dialogueLines: []
-    shortDialogueLines: []
+    dialogueLines:
+    - dialogueLine: 
+      ownedBy: 0
+    - dialogueLine: 
+      ownedBy: 0
+    shortDialogueLines:
+    - dialogueLine: 
+      ownedBy: 0
   - dialogueName: 
     doing: 0
     complete: 0
@@ -31055,6 +31047,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
   dialogueManager: {fileID: 0}
   dialogueNumber: 0
+  dialoguePosition: {x: 0, y: 0}
 --- !u!1 &1959281336
 GameObject:
   m_ObjectHideFlags: 0
@@ -33016,28 +33009,13 @@ GameObject:
   m_Component:
   - component: {fileID: 2023363383}
   - component: {fileID: 2023363382}
-  - component: {fileID: 2023363381}
   m_Layer: 0
   m_Name: Thaddeus (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &2023363381
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2023363380}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 1861721420}
-  dialogueNumber: 1
+  m_IsActive: 1
 --- !u!212 &2023363382
 SpriteRenderer:
   serializedVersion: 2
@@ -36240,7 +36218,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: 152.5
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z

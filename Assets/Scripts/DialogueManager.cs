@@ -93,12 +93,13 @@ public class DialogueManager : MonoBehaviour
             }
         }
     }
-    public void StartDialogue(int dialogueNumber)
+    public void StartDialogue(int dialogueNumber, Vector2 diaolguePosition)
     {
         Player.canMove = false;
         Player.chargeJump.canMove = false;
         inDialogue = true;
         currentDialogue = dialogueNumber;
+        textBox.transform.position = diaolguePosition;
     }
 
     [Serializable] internal class Dialogue
