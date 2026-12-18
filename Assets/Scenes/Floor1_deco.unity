@@ -3968,7 +3968,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -968.3, y: -538.06}
+  m_AnchoredPosition: {x: -967.08, y: -533.39}
   m_SizeDelta: {x: 400, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &255221301
@@ -4006,8 +4006,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -29601,6 +29601,12 @@ MonoBehaviour:
     shortDialogueLines:
     - dialogueLine: 
       ownedBy: 0
+    - dialogueLine: "Damn, that jumps high up\u2026"
+      ownedBy: 3
+    - dialogueLine: What was that?
+      ownedBy: 1
+    - dialogueLine: Oh, uh...nothing.
+      ownedBy: 3
   - dialogueName: 
     doing: 0
     complete: 0
@@ -31206,7 +31212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78b80b7d47acb9428d12db0ebed69c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
-  dialogueManager: {fileID: 0}
+  dialogueManager: {fileID: 1861721420}
   dialogueNumber: 0
   dialoguePosition: {x: 0, y: 0}
 --- !u!1 &1959281336
@@ -33176,7 +33182,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &2023363382
 SpriteRenderer:
   serializedVersion: 2
@@ -36379,7 +36385,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 152.5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
