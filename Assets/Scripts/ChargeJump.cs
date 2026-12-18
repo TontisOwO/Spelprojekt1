@@ -12,6 +12,7 @@ public class ChargeJump : MonoBehaviour
     [SerializeField] private Rigidbody2D myRigidbody;
     [SerializeField] private Animator anim;
     [SerializeField] private SpriteRenderer visual;
+    [SerializeField] private AudioSource chargeSound;
     [SerializeField] private float chargeJumpForce = 50;
     InputAction moveAction;
     InputAction chargeJumpAction;
@@ -62,11 +63,19 @@ public class ChargeJump : MonoBehaviour
                     myRigidbody.linearVelocityY = chargeJumpForce;
                     myRigidbody.linearVelocityX = chargeJumpForce * facing;
                 }
+                else
+                {
+                    chargeSound.Stop();
+                }
                 slider.value = 0;
                 slider.gameObject.SetActive(false);
             }
             else if (chargeJumpAction.IsPressed() && movementScript.grounded)
             {
+                if (slider.value == 0)
+                {
+                    chargeSound.Play();
+                }
                 slider.gameObject.SetActive(true);
                 movementScript.canMove = false;
                 slider.value += (Time.deltaTime / BeatLength);
