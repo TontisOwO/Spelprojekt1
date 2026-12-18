@@ -2,8 +2,7 @@ using UnityEngine;
 
 public class AudioTile : MonoBehaviour
 {
-    [SerializeField] AudioClip touchSound;
-    private GameObject player;
+    [SerializeField] private AudioSource audioSource;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,5 +13,9 @@ public class AudioTile : MonoBehaviour
     void Update()
     {
         
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        audioSource.Play();
     }
 }

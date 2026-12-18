@@ -6771,7 +6771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueValue
   dialogueManager: {fileID: 0}
   dialogueNumber: 3
-  dialoguePosition: {x: 9, y: 13}
+  dialoguePosition: {x: 9, y: 104}
 --- !u!1001 &1047936891
 PrefabInstance:
   m_ObjectHideFlags: 0
