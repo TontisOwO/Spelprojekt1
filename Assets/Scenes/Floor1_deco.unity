@@ -29750,7 +29750,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1861721419}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3798e4b80671bcd4c9e13d9dbed51a46, type: 3}
   m_Name: 
@@ -29856,13 +29856,16 @@ MonoBehaviour:
     - dialogueLine: Good to see that you've made it.
       ownedBy: 1
       colorAsHexCodeOrPrimaryColor: 
-    - dialogueLine: It's good to see as well, Octave
+    - dialogueLine: It's good to see as well, Octave.
       ownedBy: 3
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: I gotta ask...
       ownedBy: 1
       colorAsHexCodeOrPrimaryColor: 
-    - dialogueLine: "Why haven\u2019t you gotten up the tower before?"
+    - dialogueLine: Why aren't you able to get up the tower?
+      ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
+    - dialogueLine: You're clearly a strong climber.
       ownedBy: 1
       colorAsHexCodeOrPrimaryColor: 
     - dialogueLine: I...um.
@@ -29884,8 +29887,17 @@ MonoBehaviour:
       ownedBy: 3
       colorAsHexCodeOrPrimaryColor: 
     shortDialogueLines:
-    - dialogueLine: 
-      ownedBy: 0
+    - dialogueLine: "Damn, that jumps high up\u2026"
+      ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
+    - dialogueLine: What was that?
+      ownedBy: 1
+      colorAsHexCodeOrPrimaryColor: 
+    - dialogueLine: Oh, uh...nothing.
+      ownedBy: 3
+      colorAsHexCodeOrPrimaryColor: 
+    - dialogueLine: Right...
+      ownedBy: 1
       colorAsHexCodeOrPrimaryColor: 
   - dialogueName: 
     doing: 0
@@ -36780,7 +36792,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 117.9
+      value: 167.85
       objectReference: {fileID: 0}
     - target: {fileID: 3336936894526927316, guid: 57ec2a474f6e8ff40947060952fe04cd, type: 3}
       propertyPath: m_LocalPosition.z
